@@ -379,11 +379,8 @@ a {
 }
 
 .wiki-sidebar {
-  background: var(--surface);
-  border: 1px solid #303846;
-  border-radius: 10px;
-  padding: 1.25rem;
   height: fit-content;
+  min-width: 0;
 }
 
 /* === Breadcrumbs === */
@@ -480,11 +477,82 @@ a {
 }
 
 .category-browser[style*="--category-depth: 2"] .category-group {
-  ackground: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.04);
 }
 
 .category-entries {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 1rem;
+}
+
+/* Infobox */
+.wiki-infobox {
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.infobox-header {
+  padding: 1rem;
+  background: var(--surface-hover);
+  border-bottom: 1px solid #303846;
+}
+
+.infobox-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  text-align: center;
+  color: var(--accent);
+}
+
+.infobox-image {
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #303846;
+}
+
+.infobox-image img {
+  max-width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+}
+
+.infobox-image figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.infobox-fields {
+  margin: 0;
+}
+
+.infobox-row {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  border-bottom: 1px solid #303846;
+}
+
+.infobox-row:last-child {
+  border-bottom: none;
+}
+
+.infobox-row dt,
+.infobox-row dd {
+  margin: 0;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.infobox-row dt {
+  font-weight: bold;
+  color: #b8c0cc;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.infobox-row dd {
+  color: var(--text);
 }

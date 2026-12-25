@@ -1,10 +1,27 @@
 import { defineCollection, z } from "astro:content";
 
+const infoboxSchema = z.object({
+  image: z.string().optional(),
+  caption: z.string().optional(),
+
+  fields: z.array(
+    z.object({
+      label: z.string(),
+      value: z.union([
+        z.string(),
+        z.number(),
+        z.boolean()
+      ])
+    })
+    ).optional()
+})
+
 const articleSchema = z.object({
     title: z.string(),  
     description: z.string(),
     author: z.string().optional(),
     published: z.date().optional(),
+    infobox: infoboxSchema.optional()
   });
 
 const community = defineCollection({

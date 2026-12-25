@@ -1,0 +1,52 @@
+---
+export interface InfoboxField {
+  label: string;
+  value: string | number | boolean;
+}
+
+interface Props {
+  title: string;
+  image?: string;
+  caption?: string;
+  fields?: InfoboxField[];
+}
+
+const {
+  title,
+  image,
+  caption,
+  fields = []
+} = Astro.props;
+
+const visibleFields = fields.filter(field => field.value !== null && field.value !== undefined && field.value !== "");
+---
+
+<section class="wiki-infobox", aria-label={`${title} information`}>
+  <header class="infobox-header">
+    <h2>{title}</h2>
+  </header>
+
+  {
+    image && (
+      <figure class="infobox-image">
+        <img src={image} alt={title} loading="lazy"/>
+        {caption && (<figcaption>{caption}</figcaption>)}
+      </figure>
+    )
+  }
+
+  {
+    visibleFields.length > 0 && (
+      <dl class="infobox-fields">
+        {
+          visibleFields.map(field => (
+            <div class="infobox-row">
+              <dt>{field.label}</dt>
+              <dd>{String(field.value)}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    )
+  }
+</section>
