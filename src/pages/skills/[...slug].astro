@@ -1,29 +1,32 @@
 ---
-import { getCollection } from "astro:content";
-import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getCollection, render } from "astro:content";
+import WikiLayout from "../../layouts/WikiLayout.astro";
+import { createBreadcrumbs } from "../../utils/breadcrumbs";
 
 export async function getStaticPaths() {
     const guides = await getCollection("skills");
 
-    return guides.map(guide => ({
+    return guides.map(entry => ({
         params: {
-            slug: guide.slug
+            slug: entry.id.replace(/\.md$/, "")
         },
         props: {
-            guide
+            entry
         }
     }));
 }
 
-const { guide } = Astro.props;
-const { Content } = await guide.render();
+const { entry } = Astro.props;
+const slug = entry.id.replace(/\.md$/, "");
+const { Content } = await render(entry);
 ---
 
-<BaseLayout title={guide.data.title}>
-  <h1>{guide.data.title}</h1>
-  <p>
-    By {guide.data.author}
-  </p>
-
+<WikiLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  author={entry.data.author}
+  published={entry.data.published}
+  breadcrumbs={createBreadcrumbs("skills", slug, entry.data.title)}
+>
   <Content/>
-</BaseLayout>
+</WikiLayout>

@@ -32,9 +32,7 @@ const formattedDate = published?.toLocaleDateString("en-GB", {
 
 <BaseLayout title={`${title} | DBT Wiki`}>
 	<div class="wiki-layout container">
-	  {breadcrumbs.length > 0 && (
-	    <Breadcrumbs items={breadcrumbs} />
-	  )}
+	  {breadcrumbs.length > 0 && (<Breadcrumbs items={breadcrumbs} />)}
 
 	  <div class="wiki-columns">
 	    <article class="wiki-article">
