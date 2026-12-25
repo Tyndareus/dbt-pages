@@ -202,3 +202,101 @@ a {
     max-width: 100%
   }
 }
+
+.community-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  background: var(--surface);
+  border: 1px solid #303846;
+  border-radius: 10px;
+
+  padding: 1.5rem;
+
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.community-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.community-card-header,
+.community-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.community-card-category {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.community-card time,
+.community-card-author {
+  color: #9ca3af;
+  font-size: 0.85rem;
+}
+
+.community-card-title {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.community-card-title a {
+  color: var(--text);
+}
+
+.community-card-title a:hover {
+  color: var(--accent);
+}
+
+.community-card-description {
+  margin: 0;
+  color: #b8c0cc;
+  line-height: 1.6;
+}
+
+.community-card-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.community-card-link {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.community-card-link:hover {
+  text-decoration: underline;
+}
+
+.page-header {
+  margin-bottom: 2rem;
+}
+
+.page-header h1 {
+  font-size: 2.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  color: #b8c0cc;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+}

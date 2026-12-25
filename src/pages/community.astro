@@ -1,33 +1,35 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import CommunityCard from "../components/CommunityCard.astro";
 import { getCollection } from "astro:content";
 
-const base = import.meta.env.BASE_URL;
 const guides = await getCollection("community");
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+guides.sort((a, b) => b.data.published.getTime() - a.data.published.getTime());
 ---
 
 <BaseLayout title="Community Guides">
-  <h1>Community Guides</h1>
+  <section class="community-page container">
+    <header class="page-header">
+      <h1>Community Guides</h1>
+      <p>
+        Guides, builds and progression tips
+        contributed by the DBT community.
+      </p>
+    </header>
 
-  <p>Total Guides: {guides.length}</p>
-
-  <div class="guide-list">
-    {
-      guides.map(guide => (
-        <div class="guide-card">
-           <h2>
-             <a href={`${base}/community/${guide.slug}`}>
-               {guide.data.title}
-             </a>
-           </h2>
-           
-           <p>{guide.data.description}</p>
-
-           <small>
-             By {guide.data.author}
-           </small>
-        </div>
-      ))
-    }
-  </div>
+    <div class="community-grid">
+      {
+        guides.map(guide => (
+          <CommunityCard
+            title={guide.data.title}
+            description={guide.data.description}
+            author={guide.data.author}
+            published={guide.data.published}
+            href={`${base}community/${guide.id.replace(/\.md$/, "")}/`}
+          />
+        ))
+      }
+    </div>
+  </section>
 </BaseLayout>
