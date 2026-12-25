@@ -1,0 +1,32 @@
+---
+interface Breadcrumb {
+	label: string;
+	href?: string;
+}
+
+interface Props {
+	items: BReadcrumb[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    {
+      items.map((item, index) => (
+        <li>
+          {index > 0 && (
+            <span class="breadcrumb-separator">/</span>
+          )}
+
+          {item.href ? (
+            <a href={item.href}>{item.label}</a>
+          ) : (
+            <span aria-current="page">{item.label}</span>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+</nav>

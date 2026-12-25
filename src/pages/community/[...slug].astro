@@ -1,13 +1,13 @@
 ---
 import { getCollection } from "astro:content";
-import BaseLayout from "../../layouts/BaseLayout.astro";
+import WikiLayout from "../../layouts/WikiLayout.astro";
 
 export async function getStaticPaths() {
     const guides = await getCollection("community");
 
     return guides.map(guide => ({
         params: {
-            slug: guide.slug
+            slug: guide.id.replace(/\.md$/, "")
         },
         props: {
             guide
@@ -17,13 +17,29 @@ export async function getStaticPaths() {
 
 const { guide } = Astro.props;
 const { Content } = await guide.render();
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+
+const breadcrumbs = [
+    {
+        label: "Home",
+        href: base
+    },
+    {
+        label: "Community",
+        href: `${base}community/`
+    },
+    {
+        label: guide.data.title
+    }
+];
 ---
 
-<BaseLayout title={guide.data.title}>
-  <h1>{guide.data.title}</h1>
-  <p>
-    By {guide.data.author}
-  </p>
-
-  <Content/>
-</BaseLayout>
+<WikiLayout
+    title={guide.data.title}
+    description={guide.data.description}
+    author={guide.data.author}
+    published={guide.data.published}
+    breadcrumbs={breadcrumbs}
+>
+    <Content />
+</WikiLayout>

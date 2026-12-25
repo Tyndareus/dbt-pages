@@ -1,0 +1,75 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+
+interface Breadcrumb {
+	label: string;
+	href?: string;
+}
+
+interface Props {
+	title: string;
+	description?: string;
+	author?: string;
+	published?: Date;
+	breadcrumbs?: Breadcrumb[];
+}
+
+const {
+	title,
+	description,
+	author,
+	published,
+	breadcrumbs = []
+} = Astro.props;
+
+const formattedDate = published?.toLocaleDateString("en-GB", {
+	day: "numeric",
+	month: "long",
+	year: "numeric"
+});
+---
+
+<BaseLayout title={`${title} | DBT Wiki`}>
+	<div class="wiki-layout container">
+	  {breadcrumbs.length > 0 && (
+	    <Breadcrumbs items={breadcrumbs} />
+	  )}
+
+	  <div class="wiki-columns">
+	    <article class="wiki-article">
+
+	      <header class="wiki-header">
+	        <h1>{title}</h1>
+
+	        {description && (
+	          <p class="wiki-description">
+	            {description}
+	          </p>
+	        )}
+
+	        {(author || formattedDate) && (
+	          <div class="wiki-meta">
+	            {author && <span>By {author}</span>}
+
+	            {formattedDate && (<time datetime={published!.toISOString()}>{formattedDate}</time>)}
+	          </div>
+	        )}
+	      </header>
+
+	      <div class="wiki-content">
+	        <slot />
+	      </div>
+
+	    </article>
+
+	    {
+	      Astro.slots.has("sidebar") && (
+	        <aside class="wiki-sidebar">
+	          <slot name="sidebar" />
+	        </aside>
+	      )
+	    }
+	  </div>
+	</div>
+</BaseLayout>
