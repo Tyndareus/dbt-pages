@@ -1,0 +1,32 @@
+---
+import { getCollection } from "astro:content";
+
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CategoryBrowser from "../../components/CategoryBrowser.astro";
+import { buildCategoryTree } from "../../utils/categories";
+
+const skills = await getCollection("skills");
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+
+const entries = skills.map(skill => ({
+	id: skill.id.replace(/\.md$/, ""),
+	title: skill.data.title,
+	description: skill.data.description,
+	href: `${base}skills/${skill.id.replace(/\.md$/, "")}/`
+}));
+
+const categories = buildCategoryTree(entries);
+---
+
+<BaseLayout title="skills | DBT Wiki">
+	<section class="container">
+		<header class="page-header">
+			<h1>Skills</h1>
+			<p>
+				Browse skills by category.
+			</p>
+		</header>
+
+		<CategoryBrowser node={categories}/>
+	</section>
+</BaseLayout>

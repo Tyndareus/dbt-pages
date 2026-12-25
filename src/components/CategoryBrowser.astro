@@ -1,0 +1,34 @@
+---
+import type { CategoryNode } from "../utils/categories";
+import CommunityCard from "./CommunityCard.astro";
+
+interface Props { 
+	node: CategoryNode;
+	depth?: number;
+}
+
+const {	node, depth = 0 } = Astro.props;
+---
+<div class="category-browser">
+	{node.entries.length > 0 && (
+    <div class="category-entries">
+      {node.entries.map(entry => (
+        <CommunityCard
+          title={entry.title}
+          description={entry.description}
+          href={entry.href}
+        />
+      ))}
+    </div>
+  )}
+  {node.children.map(child => (
+    <details class="category-group" open={depth === 0}>
+      <summary class="category-heading">
+        <span>{child.name}</span>
+      </summary>
+      <div class="category-content">
+        <Astro.self node={child} depth={depth + 1} />
+      </div>
+    </details>
+  ))}
+</div>

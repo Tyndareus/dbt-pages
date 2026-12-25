@@ -19,11 +19,9 @@ export function createBreadcrumbs(
 
 	const segments = slug.split("/");
 
-	for(let i = 0; i < segments.length - 1; i++) {
-		const segment = segments[i];
+	for(const segment of segments.slice(0, -1)) {
 		breadcrumbs.push({
-			label: segment.split("-").map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" "),
-			href: `${base}${section}/${segments.slice(0, i + 1).join("/")}/`
+			label: segment.split("-").map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" ")
 		});
 	}
 
