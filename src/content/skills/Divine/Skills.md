@@ -1,3 +1,10 @@
+---
+title: Skills
+author: Errick-Schumacher-Kennedy
+description: General skills overview
+published: 2026-12-25
+---
+
 # Overview
 Skills are the main form of Ki damage in DBT:AR. They are equipped from the Skills Menu, and are non-reforgeable.
 # Mastery
