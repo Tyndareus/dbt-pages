@@ -1,4 +1,4 @@
-import type { CollectionKey} from "astro:content";
+import type { CollectionKey } from "astro:content";
 
 interface SearchCollection {
   collection: CollectionKey;
@@ -6,30 +6,30 @@ interface SearchCollection {
   category: string;
 }
 
-export const searchCollections: SearchCollection{} [
+export const searchCollections: SearchCollection[] = [
   {
-    collection: "Community",
+    collection: "community",
     path: "community",
     category: "Community"
   },	
   {
-    collection: "Forms",
+    collection: "forms",
     path: "forms",
     category: "Transformations"
   },
   {
-    collection: "Items",
+    collection: "items",
     path: "items",
     category: "Items"
   },
   {
-    collection: "Quests",
+    collection: "quests",
     path: "quests",
     category: "Quests"
   },
   {
-    collection: "Skills",
+    collection: "skills",
     path: "skills",
     category: "Skills"
-  },
+  }
 ]

@@ -47,5 +47,5 @@ const skills = defineCollection({
 });
 
 export const collections = {
-  community, forms, guides, items, quests, skills
+  community, forms, items, quests, skills
 };
