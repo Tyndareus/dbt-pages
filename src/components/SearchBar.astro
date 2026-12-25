@@ -3,7 +3,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 
 <div class="search-container" data-search>
-  <input type="search" class="search-input" placeholder="Search DBT..." aria-label="Search DBT content" autcomplete="off"/>
+  <input type="search" class="search-input" placeholder="Search DBT..." aria-label="Search DBT content" autocomplete="off"/>
+
   <div class="search-results" aria-live="polite" hidden></div>
 </div>
 
@@ -17,21 +18,26 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
   }
 
   const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+
   document.querySelectorAll<HTMLElement>("[data-search]").forEach(container => {
     const input = container.querySelector<HTMLInputElement>(".search-input")!;
-    const result = container.querySelector<HTMLElement>(".search-results")!;
+    const results = container.querySelector<HTMLElement>(".search-results")!;
+
     let entries: SearchEntry[] = [];
 
     async function loadIndex() {
       try {
         const response = await fetch(`${base}search-index.json`);
-        if(!response.ok) {
-            throw new Error(`Search index returned ${response.status}`);
+        if (!response.ok) {
+          throw new Error(`Search index returned ${response.status}`);
         }
-        
+
         entries = await response.json();
-      }
-      catch(error) {
+
+        if(input.value.trim()) {
+          renderResults(input.value);
+        }
+      } catch (error) {
         console.error("Failed to load search index:", error);
         results.textContent = "Search is currently unavailable.";
         results.hidden = false;
@@ -40,31 +46,40 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 
     function renderResults(query: string) {
       results.replaceChildren();
-      if(!query.trim()) {
+
+      if (!query.trim()) {
         results.hidden = true;
         return;
       }
 
       const normalized = query.toLowerCase().trim();
+
       const matches = entries.filter(entry => {
-        const searchable = [ entry.title, entry.description, entry.author, entry.category].join(" ").toLowerCase();
+        const searchable = [
+          entry.title,
+          entry.description,
+          entry.author,
+          entry.category
+        ].join(" ").toLowerCase();
+
         return searchable.includes(normalized);
       }).slice(0, 10);
 
-      if(matches.length === 0) {
+      if (matches.length === 0) {
         results.textContent = "No results found.";
         results.hidden = false;
         return;
       }
-
-      for(const entry of matches) {
+        
+      for (const entry of matches) {
         const link = document.createElement("a");
+
         link.href = entry.url;
         link.className = "search-result";
-        
+
         const title = document.createElement("strong");
         title.textContent = entry.title;
-        
+
         const description = document.createElement("small");
         description.textContent = entry.description;
 
@@ -72,18 +87,22 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
         results.append(link);
       }
 
-      results.hidden = false;      
+      results.hidden = false;
     }
 
+    input.addEventListener("input", () => {
+      renderResults(input.value);
+    });
+
     input.addEventListener("keydown", event => {
-      if(event.key === "Escape") {
+      if (event.key === "Escape") {
         input.value = "";
         results.hidden = true;
       }
     });
 
     document.addEventListener("click", event => {
-      if(!container.contains(event.target as Node)) {
+      if (!container.contains(event.target as Node)) {
         results.hidden = true;
       }
     });
