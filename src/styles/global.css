@@ -1,9 +1,10 @@
 :root {
-  --bg: #0b0d12;
-  --surface: #141923;
-  --surface-hover: #1b2230;
+  --bg: #2E1F1C; /* #0b0d12; original */
+  --surface: #8A6E58; /* #141923; original */
+  --surface-hover: #1b2230; 
   --text: #ececec;
   --accent: #ff9f1c;
+  /* I have this orange: #F97022 used in thead, and this medium dark brown: #4E2F1A used in tbody, from DBZ kakarot, I don't know where to put them for now, accent could be either-or, and I would need one more variable for the other */
 }
 
 html,
@@ -21,7 +22,30 @@ body {
 }
 
 main { 
-  padding: 2rem 0;
+  padding: 2rem 10px; /* 2rem 0; original */
+}
+
+table {
+    border-collapse: collapse;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #FDEECF;
+}
+
+thead{
+    border-style: solid;
+    background-color: #F97022;
+    color: black;
+}
+
+tbody {
+    background-color: #4E2F1A;
+}
+
+th, td {
+    border-width: 1px;
+    border-style: solid;
+    padding: 2px 5px;
 }
 
 .site-content {
