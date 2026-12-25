@@ -2,11 +2,12 @@
 import { getCollection, render } from "astro:content";
 import WikiLayout from "../../layouts/WikiLayout.astro";
 import { createBreadcrumbs } from "../../utils/breadcrumbs";
+import Infobox from "../../components/wiki/Infobox.astro";
 
 export async function getStaticPaths() {
-    const guides = await getCollection("items");
+    const entries = await getCollection("items");
 
-    return guides.map(entry => ({
+    return entries.map(entry => ({
         params: {
             slug: entry.id.replace(/\.md$/, "")
         },
@@ -29,4 +30,16 @@ const { Content } = await render(entry);
   breadcrumbs={createBreadcrumbs("items", slug, entry.data.title)}
 >
   <Content/>
+
+  {
+    entry.data.infobox && (
+        <Infobox
+            slot="sidebar"
+            title={entry.data.title}
+            image={entry.data.infobox.image}
+            caption={entry.data.infobox.caption}
+            fields={entry.data.infobox.fields}
+        />
+    )
+  }
 </WikiLayout>
