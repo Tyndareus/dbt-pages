@@ -1,21 +1,93 @@
 ---
-const base = import.meta.env.BASE_URL;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 
-<nav class="nav">
-  <div class="nav-container">
-    <a href={`${base}`} class="logo">DBT</a>
+<div class="search-container" data-search>
+  <input type="search" class="search-input" placeholder="Search DBT..." aria-label="Search DBT content" autcomplete="off"/>
+  <div class="search-results" aria-live="polite" hidden></div>
+</div
 
-    <div class="links">
-      <a href={`${base}`}>Home</a>
-      <a href={`${base}/community`}>Community</a>
-      <a href="/guides">Guides</a>
-      <a href="https://steamcommunity.com" target="_blank">
-        Workshop
-      </a>
-      <a href="https://discord.gg/dbtanotherroad target="_blank">
-        Discord
-      </a>
-    </div>
-  </div>
-</nav>
+<script>
+  interface SearchEntry {
+    title: string;
+    description: string;
+    author: string;
+    category: string;
+    url: string;
+  }
+
+  const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+  document.querySelectorAll<HTMLElement>("[data-search]").forEach(container => {
+    const input = container.querySelector<HTMLInputElement>(".search-input")!;
+    const result = container.querySelector<HTMLElement>(".search-results")!;
+    let entries: SearchEntry[] = [];
+
+    async function loadIndex() {
+      try {
+        const response = await fetch(`${base}search-index.json`);
+        if(!response.ok) {
+            throw new Error(`Search index returned ${response.status}`);
+        }
+        
+        entries = await response.json();
+      }
+      catch(error) {
+        console.error("Failed to load search index:", error);
+        results.textContent = "Search is currently unavailable.";
+        results.hidden = false;
+      }
+    }
+
+    function renderResults(query: string) {
+      results.replaceChildren();
+      if(!query.trim()) {
+        results.hidden = true;
+        return;
+      }
+
+      const normalized = query.toLowerCase().trim();
+      const matches = entries.filter(entry => {
+        const searchable = [ entry.title, entry.description, entry.author, entry.category].join(" ").toLowerCase();
+        return searchable.includes(normalized);
+      }).slice(0, 10);
+
+      if(matches.length === 0) {
+        results.textContent = "No results found.";
+        results.hidden = false;
+        return;
+      }
+
+      for(const entry of matches) {
+        const link = document.createElement("a");
+        link.href = entry.url;
+        link.className = "search-result";
+        
+        const title = document.createElement("strong");
+        title.textContent = entry.title;
+        
+        const description = document.createElement("small");
+        description.textContent = entry.description;
+
+        link.append(title, description);
+        results.append(link);
+      }
+
+      results.hidden = false;      
+    }
+
+    input.addEventListener("keydown", event => {
+      if(event.key === "Escape") {
+        input.value = "";
+        results.hidden = true;
+      }
+    });
+
+    document.addEventListener("click", event => {
+      if(!container.contains(event.target as Node)) {
+        results.hidden = true;
+      }
+    });
+
+    loadIndex();
+  });
+</script>

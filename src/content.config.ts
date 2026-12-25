@@ -19,15 +19,6 @@ const forms = defineCollection({
   }),
 });
 
-const guides = defineCollection({
-  schema: z.object({
-    title: z.string(),
-    author: z.string(),
-    description: z.string(),
-    published: z.date(),
-  }),
-});
-
 const items = defineCollection({
   schema: z.object({
     title: z.string(),
