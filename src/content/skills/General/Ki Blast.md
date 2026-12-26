@@ -8,7 +8,7 @@ infobox:
   caption: Ki Blast
   fields:
     - label: Attack Type
-      value: Blast
+      value: Blast Projectile
     - label: Damage
       value: 19 (Ki)
     - label: Ki Drain
@@ -35,4 +35,3 @@ The table below details the changes in damage and ki cost at 500 Permanent Ki.
 | ---------- | ------------ |
 | Damage     | 23 (Ki)      |
 | Ki Cost    | -14 per cast |
-
