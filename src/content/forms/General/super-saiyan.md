@@ -14,18 +14,35 @@ infobox:
     
     - label: Race
       value: Saiyan
-      
-    - label: Ki Drain
-      value: 200 Per Second
-      
-    - label: Damage Multiplier
-      value: 30%
-      
-    - label: Speed Multiplier
-      value: 15%
 
-    - label: Defense
-      value: 4
+    - label: Trait
+      value: Low Class
+
+  sections:
+    - title: Stats
+      fields:
+        - label: Damage Multiplier
+          value: 30%
+
+        - label: Speed Multiplier
+          value: 15%
+
+        - label: Ki Drain
+          value: 200 Per Second
+
+        - label: Defense
+          value: 4
+
+    - title: Mastery
+      fields:
+        - label: Damage Multiplier
+          value: 60%
+
+        - label: Speed Multiplier
+          value: 30%
+
+        - label: Ki Drain
+          value: 50 Per Second
 ---
 
 # Overview

@@ -556,3 +556,25 @@ a {
 .infobox-row dd {
   color: var(--text);
 }
+
+.infobox-section {
+  border-top: 1px solid #303846;
+}
+
+.infobox-section-title {
+  margin: 0;
+  padding: 0.75rem 1rem;
+
+  background: var(--surface-hover);
+  color: var(--accent);
+
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+
+  border-bottom: 1px solid #303846;
+}
+
+.infobox-section .infobox-fields {
+  margin: 0;
+}

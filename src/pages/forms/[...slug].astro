@@ -3,6 +3,7 @@ import { getCollection, render } from "astro:content";
 import WikiLayout from "../../layouts/WikiLayout.astro";
 import { createBreadcrumbs } from "../../utils/breadcrumbs";
 import Infobox from "../../components/wiki/Infobox.astro";
+import { createWikiLinkResolver } from "../../utils/wikiLinks";
 
 export async function getStaticPaths() {
     const entries = await getCollection("forms");
@@ -20,6 +21,7 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const slug = entry.id.replace(/\.md$/, "");
 const { Content } = await render(entry);
+const resolver = await createWikiLinkResolver();
 ---
 
 <WikiLayout
@@ -33,13 +35,15 @@ const { Content } = await render(entry);
 
   {
     entry.data.infobox && (
-        <Infobox
-            slot="sidebar"
-            title={entry.data.title}
-            image={entry.data.infobox.image}
-            caption={entry.data.infobox.caption}
-            fields={entry.data.infobox.fields}
-        />
+      <Infobox
+        slot="sidebar"
+        title={entry.data.title}
+        image={entry.data.infobox.image}
+        caption={entry.data.infobox.caption}
+        fields={entry.data.infobox.fields}
+        sections={entry.data.infobox.sections}
+        resolver={resolver}
+      />
     )
   }
 </WikiLayout>

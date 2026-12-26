@@ -2,23 +2,58 @@
 export interface InfoboxField {
   label: string;
   value: string | number | boolean;
+  link?: string;
 }
+
+export interface InfoboxSection {
+  title: string;
+  fields: InfoboxField[];
+}
+
+import type { WikiLinkResolver } from "../../utils/wikiLinks";
+import { getFieldCollection } from "../../utils/wikiLinks";
 
 interface Props {
   title: string;
   image?: string;
   caption?: string;
   fields?: InfoboxField[];
+  sections?: InfoboxSection[];
+
+  resolver?: WikiLinkResolver;
 }
 
 const {
   title,
   image,
   caption,
-  fields = []
+  fields = [],
+  sections = [],
+  resolver
 } = Astro.props;
 
 const visibleFields = fields.filter(field => field.value !== null && field.value !== undefined && field.value !== "");
+
+const visibleSections = sections
+  .map(section => ({
+    ...section,
+    fields: section.fields.filter(
+      field =>
+        field.value !== null &&
+        field.value !== undefined &&
+        field.value !== ""
+    )
+  }))
+  .filter(section => section.fields.length > 0);
+
+function resolveFieldLink(field: InfoboxField): string | undefined {
+  if(!resolver || typeof field.value !== "string") return undefined;
+
+  const collection = getFieldCollection(field.label);
+  if(!collection) return undefined;
+
+  return resolver.resolve(field.value, collection);
+}
 ---
 
 <section class="wiki-infobox", aria-label={`${title} information`}>
@@ -42,11 +77,44 @@ const visibleFields = fields.filter(field => field.value !== null && field.value
           visibleFields.map(field => (
             <div class="infobox-row">
               <dt>{field.label}</dt>
-              <dd>{String(field.value)}</dd>
+              <dd>
+                {
+                  resolveFieldLink(field) 
+                    ? (<a href={resolveFieldLink(field)}>{String(field.value)}</a>)
+                    : (String(field.value))
+                }
+              </dd>
             </div>
           ))
         }
       </dl>
     )
+  }
+
+  {
+    visibleSections.map(section => (
+      <section class="infobox-section">
+        <h3 class="infobox-section-title">
+          {section.title}
+        </h3>
+
+        <dl class="infobox-fields">
+          {
+            section.fields.map(field => (
+              <div class="infobox-row">
+                <dt>{field.label}</dt>
+                <dd>
+                {
+                  resolveFieldLink(field) 
+                    ? (<a href={resolveFieldLink(field)}>{String(field.value)}</a>)
+                    : (String(field.value))
+                }
+                </dd>
+              </div>
+            ))
+          }
+        </dl>
+      </section>
+    ))
   }
 </section>
