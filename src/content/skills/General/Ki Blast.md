@@ -1,8 +1,5 @@
 ---
 title: Ki Blast
-author: Errick-Schumacher-Kennedy
-description: The First Ki Attack
-published: 2026-12-26
 infobox:
   image: /dbt-pages/images/forms/super-saiyan.png
   caption: Ki Blast
