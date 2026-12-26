@@ -37,7 +37,13 @@ export function getFieldCollection(label: string): string | undefined {
 	return fieldCollections[normalize(label)];
 }
 
+let resolverPromise : Promise<WikiLinkResolver> | undefined;
+
 export async function createWikiLinkResolver(): Promise<WikiLinkResolver> {
+	return resolverPromise ??= buildWikiLinkResolver();
+}
+
+async function buildWikiLinkResolver() : Promise<WikiLinkResolver> {
 	const collections: CollectionKey[] = [
 		"forms",
 		"skills",
