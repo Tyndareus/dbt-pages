@@ -25,28 +25,7 @@ main {
   padding: 2rem 10px; /* 2rem 0; original */
 }
 
-table {
-    border-collapse: collapse;
-    border-width: 3px;
-    border-style: solid;
-    border-color: #FDEECF;
-}
-
-thead{
-    border-style: solid;
-    background-color: #F97022;
-    color: black;
-}
-
-tbody {
-    background-color: #4E2F1A;
-}
-
-th, td {
-    border-width: 1px;
-    border-style: solid;
-    padding: 2px 5px;
-}
+/* removed table style from here, moved under .wiki-content */
 
 .site-content {
   flex: 1;
@@ -373,9 +352,29 @@ a {
 }
 
 .wiki-content table {
-  display: block;
-  max-width: 100%;
-  overflow-x: auto;
+    /* display:block; tyn, can you tell me what this is for */
+    max-width:100%;
+    overflow-x:auto;
+    border-collapse: collapse;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #fdeecf
+}
+
+.wiki-content thead {
+    border-style: solid;
+    background-color: #f97022;
+    color: #000
+}
+
+.wiki-content tbody {
+    background-color: #4e2f1a
+}
+
+.wiki-content th,td {
+    border-width: 1px;
+    border-style: solid;
+    padding: 2px 5px
 }
 
 .wiki-sidebar {
