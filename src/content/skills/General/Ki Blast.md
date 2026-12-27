@@ -3,13 +3,15 @@ title: Ki Blast
 author: Errick-Schumacher-Kennedy
 description: The First Ki Attack
 published: 2026-12-26
+
 infobox:
   icon: Ki Blast
   caption: Ki Blast Sprite
   
   fields:
     - label: Attack Type
-      value: Blast Projectile    
+      value: Blast Projectile
+      
     - label: Traits
       values: 
         - Divine
@@ -25,21 +27,29 @@ infobox:
       fields:
         - label: Damage
           value: 19 (Ki)
+          
         - label: Ki
-          value: 18 
+          value: 18
+          
         - label: Projectile Speed
           value: 10
+          
         - label: Knockback
           value: 3
 
-   - title: Stats (Mastered)
+    - title: Stats (Mastered)
       fields:
         - label: Damage
           value: 23 (Ki)
+          
         - label: Ki
-          value: 14 
+          value: 14
+    
+           
         - label: Projectile Speed
           value: 10
+    
+          
         - label: Knockback
           value: 3
 ---
