@@ -16,6 +16,7 @@
   --surface-hover: var(--color-surface-hover);
   --text: var(--color-text);
   --accent: var(--color-accent);
+  --error-text: #e5a0a0;
 }
 
 html,
@@ -194,7 +195,7 @@ a {
 }
 
 .search-result small {
-  color: #aeb6c4;
+  color: var(--color-accent-dark);
   line-height: 1.4
 }
 
@@ -395,7 +396,7 @@ a {
 }
 
 .wiki-reference-missing {
-  color: #e5a0a0;
+  color: var(--error-text);
   text-decoration: underline dotted;
   text-decoration-color: rgba(299, 160, 160, 0.5);
   text-underline-offset: 3px;
@@ -437,7 +438,7 @@ a {
 }
 
 .breadcrumb-separator {
-  color: #596273;
+  color: var(--color-accent-dark); /* Original #aeb6c4 */
 }
 
 @media (max-width: 900px) {
