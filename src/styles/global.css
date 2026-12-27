@@ -383,6 +383,14 @@ a {
   min-width: 0;
 }
 
+.wiki-reference-missing {
+  color: #e5a0a0;
+  text-decoration: underline dotted;
+  text-decoration-color: rgba(299, 160, 160, 0.5);
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
 /* === Breadcrumbs === */
 .breadcrunbs {
   margin-bottom: 1.5rem;

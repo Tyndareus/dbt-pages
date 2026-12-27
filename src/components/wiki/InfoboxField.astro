@@ -61,24 +61,25 @@ const values = getValues();
   <dt>{field.label}</dt>
 
   <dd>
-      <ul class="infobox-values">
-          {
-              values.map(item => {
-                  const href = getHref(item);
+    <ul class="infobox-values">
+      {
+        values.map(item => {
+          const href = getHref(item);
+          const expectsReference = typeof item.value === "string" && getFieldCollection(field.label) !== undefined;
 
-                  return (
-                      <li>
-                          {href ? (
-                              <a href={href}>
-                                  {String(item.value)}
-                              </a>
-                          ) : (
-                              String(item.value)
-                          )}
-                      </li>
-                  );
-              })
-          }
-      </ul>
+          return (
+            <li>
+              {
+                href 
+                  ? (<a href={href}>{String(item.value)}</a>) 
+                  : expectsReference 
+                    ? (<span class="wiki-reference-missing" title="This wiki page is not available yet." aria-label={`${item.value}: wiki page unavailable`}>{String(item.value)}</span>)
+                    : (String(item.value))
+              }
+            </li>
+          );
+        })
+      }
+    </ul>
   </dd>
 </div>
