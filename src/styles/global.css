@@ -1,10 +1,21 @@
 :root {
-  --bg: #2E1F1C; /* #0b0d12; original */
-  --surface: #8A6E58; /* #141923; original */
-  --surface-hover: #1b2230; 
-  --text: #ececec;
-  --accent: #ff9f1c;
-  /* I have this orange: #F97022 used in thead, and this medium dark brown: #4E2F1A used in tbody, from DBZ kakarot, I don't know where to put them for now, accent could be either-or, and I would need one more variable for the other */
+  --color-text: #FFF8F6;
+  --color-text-muted: #FDEECF;
+  --color-highlight: #FFD111;
+  --color-accent: #F97022;
+  --color-accent-dark: #B55510;
+  --color-muted: #8A6E58;
+  --color-border: #5C3D38;
+  --color-surface-hover: #4E2F1A;
+  --color-surface: #2E1F1C;
+  --color-background: #0B0D12;
+
+  /* Migration */
+  --bg: var(--color-background);
+  --surface: var(--color-surface);
+  --surface-hover: var(--color-surface-hover);
+  --text: var(--color-text);
+  --accent: var(--color-accent);
 }
 
 html,
@@ -29,17 +40,17 @@ table {
     border-collapse: collapse;
     border-width: 3px;
     border-style: solid;
-    border-color: #FDEECF;
+    border-color: var(--color-border);
 }
 
 thead{
     border-style: solid;
-    background-color: #F97022;
+    background-color: var(--color-surface);
     color: black;
 }
 
 tbody {
-    background-color: #4E2F1A;
+    background-color: var(--color-surface);
 }
 
 th, td {
@@ -132,7 +143,7 @@ a {
   padding: 0.85rem 1rem;
   background: var(--surface);
   color: var(--text);
-  border: 1px solid #303846;
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   font-size: 0.95rem;
 }
@@ -148,7 +159,7 @@ a {
   left: 0;
   right: 0;
   background: var(--surface);
-  border: 1px solid #303846
+  border: 1px solid var(--color-border)
   border-radius: 8px;
   max-height: 350px;
   overflow-y: auto;
@@ -165,7 +176,7 @@ a {
   flex-direction: column;
   gap: 0.35rem;
   padding: 0.9rem 1rem;
-  border-bottom: 1px solid #303846;
+  border-bottom: 1px solid var(--color-border);
   text-decoration: none;
 }
 
@@ -209,7 +220,7 @@ a {
   gap: 0.75rem;
 
   background: var(--surface);
-  border: 1px solid #303846;
+  border: 1px solid var(--color-border);
   border-radius: 10px;
 
   padding: 1.5rem;
@@ -242,7 +253,7 @@ a {
 
 .community-card time,
 .community-card-author {
-  color: #9ca3af;
+  color: var(--color-text);
   font-size: 0.85rem;
 }
 
@@ -261,7 +272,7 @@ a {
 
 .community-card-description {
   margin: 0;
-  color: #b8c0cc;
+  color: var(--color-text-muted);
   line-height: 1.6;
 }
 
@@ -290,7 +301,7 @@ a {
 }
 
 .page-header p {
-  color: #b8c0cc;
+  color: var(--color-text-muted);
   max-width: 700px;
   line-height: 1.6;
 }
@@ -326,7 +337,7 @@ a {
 .wiki-header {
   margin-bottom: 2rem;
   padding-bottom: 1.5rem;
-  border-bottom: 1px solid #303846;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .wiki-header h1 {
@@ -335,7 +346,7 @@ a {
 }
 
 .wiki-description {
-  color: #b8c0cc;
+  color: var(--color-text-muted);
   font-size: 1.1rem;
   margin-bottom: 1rem;
 }
@@ -344,14 +355,14 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  color: #9ca3af;
+  color: var(--color-text);
   font-size: 0.9rem;
 }
 
 .wiki-content h2 {
   margin-top: 2.5rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid #303846;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .wiki-content h3 {
@@ -414,7 +425,7 @@ a {
 }
 
 .breadcrumbs a {
-  color: #9ca3af;
+  color: var(--color-text);
 }
 
 .breadcrumbs a:hover {
@@ -445,7 +456,7 @@ a {
 
 .category-group {
   background: var(--surface);
-  border: 1px solid #303846;
+  border: 1px solid var(--color-border);
   border-radius: 10px;
   overflow: hidden;
 }
@@ -477,7 +488,7 @@ a {
 
 .category-content {
   padding: 1rem;
-  border-top: 1px solid #303846;
+  border-top: 1px solid var(--color-border);
 }
 
 .category-browser[style*="--category-depth: 1"] .category-group {
@@ -504,7 +515,7 @@ a {
 .infobox-header {
   padding: 1rem;
   background: var(--surface-hover);
-  border-bottom: 1px solid #303846;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .infobox-header h2 {
@@ -518,7 +529,7 @@ a {
   margin: 0;
   padding: 1rem;
   text-align: center;
-  border-bottom: 1px solid #303846;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .infobox-image img {
@@ -530,7 +541,7 @@ a {
 .infobox-image figcaption {
   margin-top: 0.5rem;
   font-size: 0.85rem;
-  color: #9ca3af;
+  color: var(--color-text);
 }
 
 .infobox-fields {
@@ -540,7 +551,7 @@ a {
 .infobox-row {
   display: grid;
   grid-template-columns: 45% 55%;
-  border-bottom: 1px solid #303846;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .infobox-row:last-child {
@@ -557,7 +568,7 @@ a {
 
 .infobox-row dt {
   font-weight: bold;
-  color: #b8c0cc;
+  color: var(--color-text-muted);
   background: rgba(255, 255, 255, 0.025);
 }
 
@@ -566,7 +577,7 @@ a {
 }
 
 .infobox-section {
-  border-top: 1px solid #303846;
+  border-top: 1px solid var(--color-border);
 }
 
 .infobox-section-title {
@@ -580,7 +591,7 @@ a {
   font-weight: 700;
   text-align: center;
 
-  border-bottom: 1px solid #303846;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .infobox-section .infobox-fields {
