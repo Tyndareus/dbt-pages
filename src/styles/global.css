@@ -37,29 +37,6 @@ main {
   padding: 2rem 10px; /* 2rem 0; original */
 }
 
-.wiki-content table {
-    border-collapse: collapse;
-    border-width: 3px;
-    border-style: solid;
-    border-color: var(--color-border);
-}
-
-.wiki-content thead {
-    border-style: solid;
-    background-color: var(--color-surface);
-    color: black;
-}
-
-.wiki-content tbody {
-    background-color: var(--color-surface);
-}
-
-.wiki-content th, td {
-    border-width: 1px;
-    border-style: solid;
-    padding: 2px 5px;
-}
-
 .site-content {
   flex: 1;
 }
@@ -385,9 +362,28 @@ a {
 }
 
 .wiki-content table {
-  display: block;
-  max-width: 100%;
-  overflow-x: auto;
+    max-width:100%;
+    overflow-x:auto;
+    border-collapse: collapse;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #fdeecf
+}
+
+.wiki-content thead {
+    border-style: solid;
+    background-color: #f97022;
+    color: #000
+}
+
+.wiki-content tbody {
+    background-color: #4e2f1a
+}
+
+.wiki-content th,td {
+    border-width: 1px;
+    border-style: solid;
+    padding: 2px 5px
 }
 
 .wiki-sidebar {
