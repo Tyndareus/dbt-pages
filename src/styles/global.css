@@ -37,24 +37,24 @@ main {
   padding: 2rem 10px; /* 2rem 0; original */
 }
 
-table {
+.wiki-content table {
     border-collapse: collapse;
     border-width: 3px;
     border-style: solid;
     border-color: var(--color-border);
 }
 
-thead{
+.wiki-content thead {
     border-style: solid;
     background-color: var(--color-surface);
     color: black;
 }
 
-tbody {
+.wiki-content tbody {
     background-color: var(--color-surface);
 }
 
-th, td {
+.wiki-content th, td {
     border-width: 1px;
     border-style: solid;
     padding: 2px 5px;
