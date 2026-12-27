@@ -5,7 +5,7 @@ description: The First Beam Attack
 published: 2026-12-26
 infobox:
   image: /dbt-pages/images/forms/super-saiyan.png
-  caption: Ki Blast
+  caption: Energy Wave Sprite
   fields:
     - label: Attack Type
       value: Charged Beam
@@ -28,7 +28,10 @@ infobox:
           
         - label: Ki
           value: 120 per second<br>360 Fully Charged
-          
+        
+        - label: Charge Time
+          value: 3s
+         
         - label: Projectile Speed
           value: 5
           
@@ -42,6 +45,9 @@ infobox:
           
         - label: Ki
           value: 90 per second<br>270 Fully Charged
+           
+        - label: Charge Time
+          value: 3s
            
         - label: Projectile Speed
           value: 5
