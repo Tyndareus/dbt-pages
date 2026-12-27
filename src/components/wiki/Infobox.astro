@@ -21,10 +21,13 @@ export interface InfoboxSection {
 import type { WikiLinkResolver } from "../../utils/wikiLinks";
 import { getFieldCollection } from "../../utils/wikiLinks";
 import InfoboxFieldComponent from "./InfoboxField.astro";
+import { resolveAssetPath } from "../../utils/assets"
+import AtlasIcon from "./AtlasIcon.astro";
 
 interface Props {
   title: string;
   image?: string;
+  icon?: string;
   caption?: string;
   fields?: InfoboxField[];
   sections?: InfoboxSection[];
@@ -35,6 +38,7 @@ interface Props {
 const {
   title,
   image,
+  icon,
   caption,
   fields = [],
   sections = [],
@@ -92,6 +96,10 @@ function getFieldValues(field: InfoboxField): InfoboxLinkedValue[] {
 
     return [];
 }
+
+const resolvedImage = resolveAssetPath(image);
+const showIcon = Boolean(icon);
+const showImage = !showIcon && Boolean(image);
 ---
 
 <section class="wiki-infobox", aria-label={`${title} information`}>
@@ -100,10 +108,21 @@ function getFieldValues(field: InfoboxField): InfoboxLinkedValue[] {
   </header>
 
   {
-    image && (
-      <figure class="infobox-image">
-        <img src={image} alt={title} loading="lazy"/>
-        {caption && (<figcaption>{caption}</figcaption>)}
+    (showIcon || showImage) && (
+        <figure class="infobox-image">
+          {showIcon ? (
+            <AtlasIcon name={icon!} />
+          ) : (
+          <img
+            src={resolveAssetPath(image)}
+            alt={title}
+            loading="lazy"
+          />
+        )}
+
+        {caption && (
+          <figcaption>{caption}</figcaption>
+        )}
       </figure>
     )
   }

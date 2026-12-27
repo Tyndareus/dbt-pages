@@ -29,6 +29,7 @@ const infoboxSectionSchema = z.object({
 
 const infoboxSchema = z.object({
   image: z.string().optional(),
+  icon: z.string().optional(),
   caption: z.string().optional(),
 
   fields: z.array(infoboxFieldSchema).optional(),

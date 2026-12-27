@@ -619,3 +619,9 @@ a {
 .infobox-values a:hover {
   text-decoration: underline;
 }
+
+.infobox-icon {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}

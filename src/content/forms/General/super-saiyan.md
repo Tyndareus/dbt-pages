@@ -5,7 +5,7 @@ description: Information on the Super Saiyan transformation
 published: 2026-12-21
 
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: SSJ1 
   caption: Super Saiyan Transformation
   
   fields:
