@@ -1,8 +1,16 @@
 ---
+export type InfoboxValue = string | number | boolean;
+
+export interface InfoboxLinkedValue {
+    value: InfoboxValue;
+    link?: string;
+}
+
 export interface InfoboxField {
-  label: string;
-  value: string | number | boolean;
-  link?: string;
+    label: string;
+    value?: InfoboxValue;
+    values?: (InfoboxValue | InfoboxLinkedValue)[];
+    link?: string;
 }
 
 export interface InfoboxSection {
@@ -12,6 +20,7 @@ export interface InfoboxSection {
 
 import type { WikiLinkResolver } from "../../utils/wikiLinks";
 import { getFieldCollection } from "../../utils/wikiLinks";
+import InfoboxFieldComponent from "./InfoboxField.astro";
 
 interface Props {
   title: string;
@@ -32,27 +41,56 @@ const {
   resolver
 } = Astro.props;
 
-const visibleFields = fields.filter(field => field.value !== null && field.value !== undefined && field.value !== "");
+function hasValues(field: InfoboxField) : boolean {
+  return field.values?.length 
+    ? field.values.length > 0 
+    : field.value !== undefined && field.value !== null && field.value !== "";
+}
+
+const visibleFields = fields.filter(hasValues);
 
 const visibleSections = sections
   .map(section => ({
     ...section,
-    fields: section.fields.filter(
-      field =>
-        field.value !== null &&
-        field.value !== undefined &&
-        field.value !== ""
-    )
+    fields: section.fields.filter(hasValues)
   }))
   .filter(section => section.fields.length > 0);
 
-function resolveFieldLink(field: InfoboxField): string | undefined {
-  if(!resolver || typeof field.value !== "string") return undefined;
+function resolveFieldLink(field: InfoboxField, item: InfoboxLinkedValue): string | undefined {
+    if (item.link) {
+        return resolveLink(item.link);
+    }
 
-  const collection = getFieldCollection(field.label);
-  if(!collection) return undefined;
+    if (!resolver || typeof item.value !== "string") {
+        return undefined;
+    }
 
-  return resolver.resolve(field.value, collection);
+    const collection = getFieldCollection(field.label);
+
+    if (!collection) {
+        return undefined;
+    }
+
+    return resolver.resolve(item.value, collection);
+}
+
+function getFieldValues(field: InfoboxField): InfoboxLinkedValue[] {
+    if (field.values?.length) {
+        return field.values.map(value =>
+            typeof value === "object"
+                ? value
+                : { value }
+        );
+    }
+
+    if (field.value !== undefined) {
+        return [{
+            value: field.value,
+            link: field.link
+        }];
+    }
+
+    return [];
 }
 ---
 
@@ -75,16 +113,7 @@ function resolveFieldLink(field: InfoboxField): string | undefined {
       <dl class="infobox-fields">
         {
           visibleFields.map(field => (
-            <div class="infobox-row">
-              <dt>{field.label}</dt>
-              <dd>
-                {
-                  resolveFieldLink(field) 
-                    ? (<a href={resolveFieldLink(field)}>{String(field.value)}</a>)
-                    : (String(field.value))
-                }
-              </dd>
-            </div>
+            <InfoboxFieldComponent field={field} resolver={resolver}/>
           ))
         }
       </dl>
@@ -101,16 +130,7 @@ function resolveFieldLink(field: InfoboxField): string | undefined {
         <dl class="infobox-fields">
           {
             section.fields.map(field => (
-              <div class="infobox-row">
-                <dt>{field.label}</dt>
-                <dd>
-                {
-                  resolveFieldLink(field) 
-                    ? (<a href={resolveFieldLink(field)}>{String(field.value)}</a>)
-                    : (String(field.value))
-                }
-                </dd>
-              </div>
+              <InfoboxFieldComponent field={field} resolver={resolver}/>
             ))
           }
         </dl>

@@ -12,21 +12,30 @@ export interface WikiLinkResolver {
 
 const fieldCollections: Record<string, string> = {
 	trait: "traits",
-	traits: "traits",
+    traits: "traits",
 
-	form: "forms",
-	transformation: "forms",
-	"required form": "forms",
-	"previous form": "forms",
+    form: "forms",
+    forms: "forms",
+    transformation: "forms",
+    transformations: "forms",
+    "required form": "forms",
+    "required forms": "forms",
+    "previous form": "forms",
 
-	skill: "skills",
-	"required skill": "skills",
+    skill: "skills",
+    skills: "skills",
+    "required skill": "skills",
+    "required skills": "skills",
 
-	item: "items",
-	"required item": "items",
+    item: "items",
+    items: "items",
+    "required item": "items",
+    "required items": "items",
 
-	quest: "quests",
-	"required quest": "quests"
+    quest: "quests",
+    quests: "quests",
+    "required quest": "quests",
+    "required quests": "quests"
 };
 
 function normalize(value: string) : string {

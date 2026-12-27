@@ -15,8 +15,12 @@ infobox:
     - label: Race
       value: Saiyan
 
-    - label: Trait
-      value: Low Class
+    - label: Traits
+      values: 
+        - Divine
+        - Low Class
+        - Prodigy
+        - Primal
 
   sections:
     - title: Stats

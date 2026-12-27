@@ -1,13 +1,26 @@
 import { defineCollection, z } from "astro:content";
 
+const infoboxValueSchema = z.union([
+  z.string(),
+  z.number(),
+  z.boolean()
+]);
+
 const infoboxFieldSchema = z.object({
   label: z.string(),
-  value: z.union([
-    z.string(),
-    z.number(),
-    z.boolean()
-  ])
-});
+  value: infoboxValueSchema.optional(),
+  values: z.array(
+    z.union([
+      infoboxValueSchema,
+      z.object({
+        value: infoboxValueSchema,
+        link: z.string().optional()
+      })
+    ])
+    ).optional(),
+
+  link: z.string().optional()
+}).refine(field => field.value !== undefined || (field.values?.length ?? 0) > 0, "An infobox field must contain a value or values");
 
 const infoboxSectionSchema = z.object({
   title: z.string(),

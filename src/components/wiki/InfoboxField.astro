@@ -1,0 +1,84 @@
+---
+import type {
+  InfoboxField,
+  InfoboxLinkedValue
+} from "./Infobox.astro";
+
+import type { WikiLinkResolver } from "../../utils/wikiLinks";
+import { getFieldCollection } from "../../utils/wikiLinks";
+
+interface Props {
+  field: InfoboxField;
+  resolver?: WikiLinkResolver;
+}
+
+const { field, resolver } = Astro.props;
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+
+function resolveLink(link: string): string {
+  if (/^https?:\/\//i.test(link)) {
+      return link;
+  }
+
+  return `${base}${link.replace(/^\/+/, "")}`;
+}
+
+function getValues(): InfoboxLinkedValue[] {
+  if (field.values?.length) {
+      return field.values.map(value =>
+          typeof value === "object"
+              ? value
+              : { value }
+      );
+  }
+
+  return field.value !== undefined
+      ? [{ value: field.value, link: field.link }]
+      : [];
+}
+
+function getHref(item: InfoboxLinkedValue): string | undefined {
+  if (item.link) {
+      return resolveLink(item.link);
+  }
+
+  if (!resolver || typeof item.value !== "string") {
+      return undefined;
+  }
+
+  const collection = getFieldCollection(field.label);
+
+  return collection
+      ? resolver.resolve(item.value, collection)
+      : undefined;
+}
+
+const values = getValues();
+---
+
+<div class="infobox-row">
+  <dt>{field.label}</dt>
+
+  <dd>
+      <ul class="infobox-values">
+          {
+              values.map(item => {
+                  const href = getHref(item);
+
+                  return (
+                      <li>
+                          {href ? (
+                              <a href={href}>
+                                  {String(item.value)}
+                              </a>
+                          ) : (
+                              String(item.value)
+                          )}
+                      </li>
+                  );
+              })
+          }
+      </ul>
+  </dd>
+</div>
