@@ -1,7 +1,7 @@
 ---
 interface Props {
   title: string;
-  description: string;
+  description?: string;
   author?: string;
   published?: Date;
   category?: string;
@@ -37,9 +37,9 @@ const formattedDate = published?.toLocaleDateString("en-GB", {
 		<a href={href}>{title}</a>
 	</h2>
 
-	<p class="community-card-description">
-		{description}
-	</p>
+	{ description && (
+	<p class="community-card-description">description</p>)
+	}
 
 	<div class="community-card-footer">
 		{author &&(<span class="communuty-card-author">By {author}</span> )}

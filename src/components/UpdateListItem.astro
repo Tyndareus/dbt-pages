@@ -1,7 +1,7 @@
 ---
 interface Props { 
   title: string;
-  description: string;
+  description?: string;
   published: Date;
   type: string;
   version?: string;
@@ -42,7 +42,11 @@ const formattedDate = published.toLocaleDateString("en-GB", {
       <a href={href}>{title}</a>
     </h2>
 
-    <p>{description}</p>
+    {
+      description && (
+        <p>{description}</p>
+      )
+    }
   </div>
 
   <a class="update-list-arrow" href={href} aria-label={`Read ${title}`}>

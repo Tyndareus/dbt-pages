@@ -71,7 +71,7 @@ const skills = defineCollection({
 const updates = defineCollection({
   schema: z.object({
     title: z.string(),
-    description: z.string(),
+    description: z.string().optional(),
     author: z.string().optional(),
     published: z.coerce.date(),
 
