@@ -59,9 +59,16 @@ export function buildCategoryTree(entries: CategoryEntry[]): CategoryNode {
       a.title.localeCompare(b.title)
     );
 
-    node.children.sort((a, b) =>
-      a.name.localeCompare(b.name)
-    );
+    node.children.sort((a, b) => {
+      const aGeneral = a.name.toLowerCase() === "general";
+      const bGeneral = b.name.toLowerCase() === "general";
+
+      if(aGeneral !== bGeneral) {
+        return aGeneral ? -1 : 1;
+      }
+
+      return a.name.localeCompare(b.name);
+    })
 
     node.children.forEach(sortNode);
   }
