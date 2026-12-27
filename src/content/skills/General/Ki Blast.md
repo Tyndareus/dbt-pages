@@ -63,6 +63,7 @@ Every trait has access to it, and the name of the attack is displayed as "(Trait
 The criteria for unlocking Ki Blast is:
 - Setting all keybinds in controls.
 - 5 Wood
+
 Afterwards, talk to Roshi, who spawns in the world upon creation.
 # Notes
 - At 13,500 Permanent Ki, the damage of Ki Blast maxes out at 35 when unmastered. When mastered, the damage of Ki Blast is 43.
