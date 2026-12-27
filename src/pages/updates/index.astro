@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import UpdatesList from "../../components/UpdateList.astro";
+
+import { getSortedUpdates, UPDATES_PER_PAGE } from "../../utils/updates";
+
+const updates = await getSortedUpdates();
+
+const totalPages = Math.max(1, Math.ceil(updates.length / UPDATES_PER_PAGE));
+const pageUpdates = updates.slice(0, UPDATES_PER_PAGE);
+---
+
+<BaseLayout title="News & Updates | DBT">
+  <section class="container updates-page">
+    <header class="page-header">
+      <h1>News & Updates</h1>
+
+      <p>
+        The latest announcements, development updates
+        and patch notes for Dragon Ball Terraria.
+      </p>
+    </header>
+
+    {
+      pageUpdates.length > 0 ? (
+        <UpdatesList
+          updates={pageUpdates}
+          currentPage={1}
+          totalPages={totalPages}
+        />
+      ) : (
+        <p>No updates have been published yet.</p>
+      )
+    }
+  </section>
+</BaseLayout>

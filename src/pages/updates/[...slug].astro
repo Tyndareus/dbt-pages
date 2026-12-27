@@ -1,0 +1,40 @@
+---
+import { getCollection, render } from "astro:content";
+
+import WikiLayout from "../../layouts/WikiLayout.astro";
+
+export async function getStaticPaths() {
+  const updates = await getCollection("updates");
+
+  return updates.map(update => ({
+    params: {
+      slug: update.id.replace(/\.(md|mdx)$/, "")
+    },
+    props: {
+      update
+    }
+  }));
+}
+
+const { update } = Astro.props;
+
+const { Content } = await render(update);
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+
+const breadcrumbs = [
+  { label: "Home", href: base },
+  { label: "News & Updates", href: `${base}updates/` },
+  { label: update.data.title }
+];
+---
+
+<WikiLayout
+  title={update.data.title}
+  description={update.data.description}
+  author={update.data.author}
+  published={update.data.published}
+  breadcrumbs={breadcrumbs}
+>
+  <Content />
+</WikiLayout>

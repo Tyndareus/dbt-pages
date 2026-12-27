@@ -68,6 +68,29 @@ const skills = defineCollection({
   schema: articleSchema
 });
 
+const updates = defineCollection({
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    author: z.string().optional(),
+    published: z.coerce.date(),
+
+    type: z.enum([
+      "Patch Notes",
+      "Announcement",
+      "Update"
+    ]),
+
+    version: z.string().optional()
+  })
+});
+
 export const collections = {
-  community, traits, forms, items, quests, skills
+  community, 
+  traits, 
+  forms, 
+  items, 
+  quests, 
+  skills,
+  updates
 };

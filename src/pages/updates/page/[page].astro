@@ -1,0 +1,56 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import UpdatesList from "../../../components/UpdateList.astro";
+
+import { getSortedUpdates, UPDATES_PER_PAGE } from "../../../utils/updates";
+
+export async function getStaticPaths() {
+  const updates = await getSortedUpdates();
+
+  const totalPages = Math.ceil(
+    updates.length / UPDATES_PER_PAGE
+  );
+
+  return Array.from(
+    { length: Math.max(0, totalPages - 1) },
+    (_, index) => {
+      const pageNumber = index + 2;
+
+      return {
+        params: {
+          page: String(pageNumber)
+        },
+        props: {
+          updates: updates.slice(
+            (pageNumber - 1) * UPDATES_PER_PAGE,
+            pageNumber * UPDATES_PER_PAGE
+          ),
+          currentPage: pageNumber,
+          totalPages
+        }
+      };
+    }
+  );
+}
+
+const {
+  updates,
+  currentPage,
+  totalPages
+} = Astro.props;
+---
+
+<BaseLayout title={`News & Updates - Page ${currentPage} | DBT`}>
+  <section class="container updates-page">
+    <header class="page-header">
+      <h1>News & Updates</h1>
+        <p>Page {currentPage}</p>
+      </header>
+
+      <UpdatesList
+        updates={updates}
+        currentPage={currentPage}
+        totalPages={totalPages}
+      />
+  </section>
+</BaseLayout>

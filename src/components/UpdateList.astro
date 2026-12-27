@@ -1,0 +1,54 @@
+---
+import type { CollectionKey } from "astro:content";
+import UpdateListItem from "./UpdateListItem.astro";
+import { getUpdateUrl, getUpdatesPageUrl } from "../utils/updates";
+
+interface Props {
+	updates: CollectionEntry<"updates">[];
+	currentPage: number;
+	totalPages: number;
+}
+
+const {
+	updates,
+	currentPage,
+	totalPages
+} = Astro.props;
+---
+
+<div class="updates-list">
+	{
+  	updates.map(update => (
+    	<UpdateListItem
+      	title={update.data.title}
+        description={update.data.description}
+        published={update.data.published}
+        type={update.data.type}
+        version={update.data.version}
+        href={getUpdateUrl(update.id)}
+      />
+    ))
+  }
+</div>
+
+{
+  totalPages > 1 && (
+  	<nav class="updates-pagination" aria-label="Updates pagination">
+    	{currentPage > 1 && (
+      	<a href={getUpdatesPageUrl(currentPage - 1)}>
+        	← Previous
+        </a>
+      )}
+
+      <span>
+      	Page {currentPage} of {totalPages}
+      </span>
+
+      {currentPage < totalPages && (
+      	<a href={getUpdatesPageUrl(currentPage + 1)}>
+        	Next →
+        </a>
+      )}
+    </nav>
+  )
+}

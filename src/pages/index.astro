@@ -1,6 +1,10 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-const base = import.meta.env.BASE_URL;
+import CommunityCard from "../components/CommunityCard.astro";
+import { getUpdateUrl, getSortedUpdates } from "../utils/updates";
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const latestUpdates = (await getSortedUpdates()).slice(0, 4);
 ---
 
 <BaseLayout title="Dragon Ball Terraria">
@@ -12,7 +16,7 @@ const base = import.meta.env.BASE_URL;
       </p>
 
       <div class="hero-buttons">
-        <a class="button" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3270649420&tscn=1797817207">
+        <a class="button" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3270649420">
           Steam Workshop
         </a>
 
@@ -38,27 +42,27 @@ const base = import.meta.env.BASE_URL;
       <h2>Documentation</h2>
       
       <div class="cards">
-        <a class="card wiki-category-card" href={`${base}/traits`}>
+        <a class="card wiki-category-card" href={`${base}traits`}>
           <h3>Traits</h3>
           <p>Unique paths for characters</p>
           <span class="card-arrow">Explore →</span>
         </a>
-        <a class="card wiki-category-card" href={`${base}/forms`}>
+        <a class="card wiki-category-card" href={`${base}forms`}>
           <h3>Forms</h3>
           <p>Available forms, unlock requirements and mastery information</p>
           <span class="card-arrow">Explore →</span>
         </a>        
-        <a class="card wiki-category-card" href={`${base}/skills`}>
+        <a class="card wiki-category-card" href={`${base}skills`}>
           <h3>Skills</h3>
           <p>Abilities, Techniques and Combat Skills</p>
           <span class="card-arrow">Explore →</span>
         </a>
-        <a class="card wiki-category-card" href={`${base}/items`}>
+        <a class="card wiki-category-card" href={`${base}items`}>
           <h3>Items</h3>
           <p>Equipment, Accessories and miscellaneous items</p>
           <span class="card-arrow">Explore →</span>
         </a>
-        <a class="card wiki-category-card" href={`${base}/quests`}>
+        <a class="card wiki-category-card" href={`${base}quests`}>
           <h3>Quests</h3>
           <p>All the quests</p>
           <span class="card-arrow">Explore →</span>
@@ -77,9 +81,45 @@ const base = import.meta.env.BASE_URL;
           </p>
         </div>
 
-        <a class="button" href={`${base}/community/getting-started/`}>Getting Stared →</a>
+        <a class="button" href={`${base}community/getting-started/`}>Getting Stared →</a>
       </div>
     </div>
   </section>  
+
+  <section class="latest-updates">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <h2>Latest Updates</h2>
+          <p>News, announcements and patch notes from the DBT team.</p>
+        </div>
+
+        <a class="section-more" href={`${base}updates/`}>
+          View all updates →
+        </a>
+      </div>
+
+      {
+        latestUpdates.length > 0 ? (
+          <div class="community-grid">
+            {
+              latestUpdates.map(update => (
+                <CommunityCard
+                  title={update.data.title}
+                  description={update.data.description}
+                  author={update.data.author}
+                  published={update.data.published}
+                  category={update.data.type}
+                  href={getUpdateUrl(update.id)}
+                />
+              ))
+            }
+          </div>
+        ) : (
+          <p>No updates have been published yet.</p>
+        )
+      }
+    </div>
+  </section>
 
 </BaseLayout>

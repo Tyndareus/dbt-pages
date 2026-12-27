@@ -1,0 +1,51 @@
+---
+interface Props { 
+  title: string;
+  description: string;
+  published: Date;
+  type: string;
+  version?: string;
+  href: string;
+}
+
+const {
+  title,
+  description,
+  published,
+  type,
+  version,
+  href
+} = Astro.props;
+
+const formattedDate = published.toLocaleDateString("en-GB", {
+  day: "numeric",
+  month: "short",
+  year: "numeric"
+});
+---
+
+<article class="update-list-item">
+  <div class="update-list-meta">
+    <span class="update-type">{type}</span>
+
+    {version && (
+      <span class="update-version">v{version}</span>
+    )}
+
+    <time datetime={published.toISOString()}>
+      {formattedDate}
+    </time>
+  </div>
+
+  <div class="update-list-content">
+    <h2>
+      <a href={href}>{title}</a>
+    </h2>
+
+    <p>{description}</p>
+  </div>
+
+  <a class="update-list-arrow" href={href} aria-label={`Read ${title}`}>
+        →
+  </a>
+</article>
