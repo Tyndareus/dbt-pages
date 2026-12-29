@@ -3,6 +3,7 @@ export interface CategoryEntry {
 	title: string;
 	description: string;
 	href: string;
+  icon?: string;
 }
 
 export interface CategoryNode {

@@ -12,7 +12,8 @@ const entries = traits.map(trait => ({
 	id: trait.id.replace(/\.md$/, ""),
 	title: trait.data.title,
 	description: trait.data.description,
-	href: `${base}traits/${trait.id.replace(/\.md$/, "")}/`
+	href: `${base}traits/${trait.id.replace(/\.md$/, "")}/`,
+	icon: trait.data.infobox?.icon
 }));
 
 const categories = buildCategoryTree(entries);
