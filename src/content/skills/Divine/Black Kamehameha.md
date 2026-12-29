@@ -9,18 +9,47 @@ infobox:
   fields:
     - label: Attack Type
       value: Charged Beam
-    - label: Damage
-      value: 20 (Ki)
-    - label: Ki Drain
-      value: -105 per second
-    - label: Full Charge Ki Drain
-      value: -735
-    - value: Charge Time
-      label: 7 seconds
-    - label: Use Speed
-      value: 5
-    - label: Knockback
-      value: 2
+      
+    - label: Traits
+      values: 
+        - Divine
+
+  sections:
+    - title: Stats (Unmastered)
+      fields:
+        - label: Damage
+          value: 20 (Ki)
+          
+        - label: Ki
+          value: 105 per second<br>735 Fully Charged
+        
+        - label: Charge Time
+          value: 7s
+        
+        - label: Projectile Speed
+          value: 5
+          
+        - label: Knockback
+          value: 2
+
+    - title: Stats (Mastered)
+      fields:
+        - label: Damage
+          value: 25 (Ki)
+          
+        - label: Ki
+          values: 
+          - 78 per second
+          - 546 Fully Charged
+          
+        - label: Charge Time
+          value: 7s
+           
+        - label: Projectile Speed
+          value: 5
+          
+        - label: Knockback
+          value: 2
 ---
 
 
@@ -35,8 +64,7 @@ Black Kamehameha is a Divine Trait exclusive chargeable beam. Upon holding attac
 # Unlock 
 The criteria for unlocking Black Kamehameha is:
 - Having 4000 Permanent Ki
-- Mastery of [Energy Wave](../../General/Energy%20Wave)
-
+- Mastery of Energy Wave
 Upon fulfilling this criteria, Black Kamehameha will be immediately unlocked and accessible.
 # Mastery
 Upon mastery, Energy Wave will show "(Mastered)" at the end of the attack name when equipped.

@@ -5,18 +5,49 @@ description: A Melee Ki Attack
 published: 2026-12-26
 infobox:
   image: /dbt-pages/images/forms/super-saiyan.png
-  caption: Ki Blast
+  caption: Energy Blade Sprite
   fields:
     - label: Attack Type
       value: Blast
-    - label: Damage
-      value: 50 (Ki)
-    - label: Ki Drain
-      value: -84 per cast
-    - label: Use Speed
-      value: 1
-    - label: Knockback
-      value: 5
+      
+    - label: Traits
+      values: 
+        - Divine
+        - Low Class
+        - Prodigy
+        - Primal
+        - Legendary
+        - Legendary Primal
+        - Ancient
+
+  sections:
+    - title: Stats (Unmastered)
+      fields:
+        - label: Damage
+          value: 50 (Ki)
+          
+        - label: Ki
+          value: 84 per cast
+          
+        - label: Projectile Speed
+          value: 1
+          
+        - label: Knockback
+          value: 5
+
+    - title: Stats (Mastered)
+      fields:
+        - label: Damage
+          value: 74 (Ki)
+          
+        - label: Ki
+          value: 63 per cast
+           
+        - label: Projectile Speed
+          value: 1
+          
+        - label: Knockback
+          value: 5
 ---
 
 

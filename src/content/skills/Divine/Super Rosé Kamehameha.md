@@ -4,7 +4,7 @@ author: Errick-Schumacher-Kennedy
 description: The First Divine Beam Attack
 published: 2026-12-26
 infobox:
-  image: SuperRoseKamehamehaBeam
+  image: /dbt-pages/images/forms/super-saiyan.png
   caption: Super Rosé Kamehameha Sprite
   fields:
     - label: Attack Type
@@ -36,8 +36,8 @@ infobox:
           
         - label: Ki
           values:
-            - 189 per second
-            - 1512 Fully Charged
+           - 189 per second
+           - 1512 Fully Charged
            
         - label: Projectile Speed
           value: 5
@@ -62,5 +62,12 @@ The criteria for unlocking Black Kamehameha is:
 	- Master Super Saiyan God
 	- In Super Saiyan God, select the Super Saiyan (Divine Super Saiyan) transformation.
 	- Press the Transformation Button
+Upon fulfilling transforming into Super Saiyan Rosé, Super Rosé Kamehamehawill be immediately unlocked and accessible.
+# Mastery
+Upon mastery, Super Rosé Kamehameha will show "(Mastered)" at the end of the attack name when equipped.
+The table below details the changes in damage and ki cost at 500 Permanent Ki.
 
-Upon fulfilling transforming into Super Saiyan Rosé, Super Rosé Kamehameha will be immediately unlocked and accessible.
+| Properties | Mastered Values                         |
+| ---------- | --------------------------------------- |
+| Damage     | 52 (Ki)                                 |
+| Ki Cost    | -189 per second<br>-1512 at Full Charge |

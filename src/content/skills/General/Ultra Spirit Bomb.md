@@ -1,24 +1,51 @@
 ---
-title: Energy Wave
+title: Ultra Spirit Bomb
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 infobox:
   image: /dbt-pages/images/forms/super-saiyan.png
-  caption: Ki Blast
+  caption: Ultra Spirit Bomb Sprite
   fields:
     - label: Attack Type
       value: Charged Beam
-    - label: Damage
-      value: 12 (Ki)
-    - label: Ki Drain
-      value: -120 per second
-    - label: Full Charge Ki Drain
-      value: -360
-    - value: Charge Time
-      label: 3 seconds
-    - label: Use Speed
-      value: 5
-    - label: Knockback
-      value: 2
+      
+    - label: Traits
+      values: 
+        - Divine
+        - Low Class
+        - Prodigy
+        - Primal
+        - Legendary
+        - Legendary Primal
+        - Ancient
+
+  sections:
+    - title: Stats (Unmastered)
+      fields:
+        - label: Damage
+          value: 12 (Ki)
+          
+        - label: Ki
+          value: 120 per second<br>360 Fully Charged
+          
+        - label: Projectile Speed
+          value: 5
+          
+        - label: Knockback
+          value: 2
+
+    - title: Stats (Mastered)
+      fields:
+        - label: Damage
+          value: 15 (Ki)
+          
+        - label: Ki
+          value: 90 per second<br>270 Fully Charged
+           
+        - label: Projectile Speed
+          value: 5
+          
+        - label: Knockback
+          value: 2
 ---
