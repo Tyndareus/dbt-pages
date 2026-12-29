@@ -4,7 +4,7 @@ author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  image: SpiritBombProjectile
   caption: Spirit Bomb Sprite
   fields:
     - label: Attack Type

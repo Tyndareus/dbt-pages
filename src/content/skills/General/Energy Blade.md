@@ -4,7 +4,7 @@ author: Errick-Schumacher-Kennedy
 description: A Melee Ki Attack
 published: 2026-12-26
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: EnergyBlade
   caption: Energy Blade Sprite
   fields:
     - label: Attack Type
