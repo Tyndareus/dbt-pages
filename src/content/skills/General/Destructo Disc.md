@@ -1,11 +1,11 @@
 ---
-title: Destructo Disk
+title: Destructo Disc
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 infobox:
   image: /dbt-pages/images/forms/super-saiyan.png
-  caption: Destructo Disk Sprite
+  caption: Destructo Disc Sprite
   fields:
     - label: Attack Type
       value: Charged Blast Projectile
@@ -27,9 +27,9 @@ infobox:
           value: 12 (Ki)
           
         - label: Ki
-          values: 120 per second
-           - 120 per second
-           - 240 Fully Charged
+          values:
+            - 120 per second
+            - 240 Fully Charged
         
         - label: Projectile Speed
           value: 5
@@ -43,7 +43,9 @@ infobox:
           value: 15 (Ki)
           
         - label: Ki
-          value: 90 per second<br>270 Fully Charged
+          values:
+            - 90 per second
+            - 270 Fully Charged
            
         - label: Projectile Speed
           value: 5
