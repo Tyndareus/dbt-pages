@@ -1,7 +1,7 @@
 ---
-title: Ki Blast
+title: Flight
 author: Errick-Schumacher-Kennedy
-description: The First Ki Attack
+description: The abiility to harness Ki for Flight
 published: 2026-12-26
 
 infobox:
@@ -26,6 +26,5 @@ infobox:
 # Unlock Conditions
 The criteria for unlocking Flight is:
 - Reaching Hardmode
-
 Afterwards, talk to Goku to learn Flight.
 # Mastery

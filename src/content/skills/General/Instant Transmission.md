@@ -1,7 +1,7 @@
 ---
-title: Ki Blast
+title: Instant Transmission
 author: Errick-Schumacher-Kennedy
-description: The First Ki Attack
+description: Teleportation using Ki Signatures
 published: 2026-12-26
 
 infobox:
