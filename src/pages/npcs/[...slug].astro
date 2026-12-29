@@ -1,0 +1,50 @@
+---
+import { getCollection, render } from "astro:content";
+import WikiLayout from "../../layouts/WikiLayout.astro";
+import { createBreadcrumbs } from "../../utils/breadcrumbs";
+import Infobox from "../../components/wiki/Infobox.astro";
+import { createWikiLinkResolver } from "../../utils/wikiLinks";
+
+export async function getStaticPaths() {
+  const entries = await getCollection("npcs");
+
+  return entries.map(entry => ({
+    params: {
+      slug: entry.id.replace(/\.md$/, "")
+    },
+    props: {
+      entry
+    }
+  }));
+}
+
+const { entry } = Astro.props;
+const slug = entry.id.replace(/\.md$/, "");
+const { Content } = await render(entry);
+const resolver = await createWikiLinkResolver();
+---
+
+<WikiLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  author={entry.data.author}
+  published={entry.data.published}
+  breadcrumbs={createBreadcrumbs("npcs", slug, entry.data.title)}
+>
+  <Content/>
+
+  {
+    entry.data.infobox && (
+      <Infobox
+        slot="sidebar"
+        title={entry.data.title}
+        image={entry.data.infobox.image}
+        icon={entry.data.infobox.icon}
+        caption={entry.data.infobox.caption}
+        fields={entry.data.infobox.fields}
+        sections={entry.data.infobox.sections}
+        resolver={resolver}
+      />
+    )
+  }
+</WikiLayout>
