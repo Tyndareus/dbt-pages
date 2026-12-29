@@ -27,8 +27,10 @@ infobox:
           value: 12 (Ki)
           
         - label: Ki
-          value: 120 per second<br>360 Fully Charged
-          
+          values: 120 per second
+           - 120 per second
+           - 240 Fully Charged
+        
         - label: Projectile Speed
           value: 5
           
