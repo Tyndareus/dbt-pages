@@ -4,7 +4,7 @@ author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 infobox:
-  image: TrapShooterProjectile
+  image: TrapShooter
   caption: Trap Shooter Sprite
   fields:
     - label: Attack Type

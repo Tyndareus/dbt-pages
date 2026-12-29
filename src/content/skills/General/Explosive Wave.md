@@ -5,7 +5,7 @@ description: The Power to pushback enemies and their projectiles.
 published: 2026-12-26
 
 infobox:
-  icon: ExplosiveWaveProjectile
+  icon: ExplosiveWave
   caption: Flight Sprite
   
   fields:

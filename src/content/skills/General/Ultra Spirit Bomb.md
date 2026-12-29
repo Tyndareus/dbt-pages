@@ -4,7 +4,7 @@ author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 infobox:
-  icon: UltraSpiritBombProjectile
+  icon: UltraSpiritBomb
   caption: Ultra Spirit Bomb Sprite
   fields:
     - label: Attack Type

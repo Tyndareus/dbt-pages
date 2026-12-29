@@ -4,7 +4,7 @@ author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 infobox:
-  icon: DodonRayProjectile
+  icon: DodonRay
   caption: Dodon Ray Sprite
   fields:
     - label: Attack Type
