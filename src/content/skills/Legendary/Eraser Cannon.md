@@ -13,6 +13,7 @@ infobox:
     - label: Traits
       values: 
         - Legendary
+        - Legendary Primal
 
   sections:
     - title: Stats (Unmastered)

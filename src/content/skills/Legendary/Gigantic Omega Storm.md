@@ -4,7 +4,7 @@ author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 infobox:
-  icon: GiganticOmegaStormBeam
+  image: /dbt-pages/images/forms/super-saiyan.png
   caption: Gigantic Omega Storm Sprite
   fields:
     - label: Attack Type
