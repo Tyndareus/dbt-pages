@@ -2,9 +2,11 @@ name: Deploy Astro
 
 on:
   push:
-    branches: 
+    branches:
       - main
 
+  workflow_dispatch:
+    
 permissions:
   contents: read
   pages: write
