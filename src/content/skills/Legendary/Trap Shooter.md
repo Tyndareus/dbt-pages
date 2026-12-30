@@ -5,6 +5,7 @@ description: The First Beam Attack
 published: 2026-12-26
 categories:
   - legendary
+  - legendary-primal
 infobox:
   icon: TrapShooter
   caption: Trap Shooter Sprite
