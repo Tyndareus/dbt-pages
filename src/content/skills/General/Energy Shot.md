@@ -26,44 +26,49 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 60 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 70 per second
+            - 105 Fully Charged
         
         - label: Charge Time
-          value: 1s
+          value: 1.5s
           
         - label: Projectile Speed
-          value: Check
+          value: 28
           
         - label: Knockback
-          value: Check
+          value: 3
 
     - title: Stats (Mastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 75 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 52 per second
+            - 78 Fully Charged
         
         - label: Charge Time
-          value: 7s
+          value: 1.5s
            
         - label: Projectile Speed
-          value: Check
+          value: 28
           
         - label: Knockback
-          value: Check
+          value: 3
 ---
 # Overview
-Energy Shot is a Charged Blast Projectile. 
+Energy Shot is a Charged Blast Projectile. When holding attack, a ball of energy forms around your hand. When the attack button is released, a ball of energy is shot towards the cursor. Upon hitting an entity, the Energy Shot bursts, dealing 50% of the projectile's damage to enemies behind it. At higher charge levels, the burst becomes larger. The attack has 3 charge levels, and can be fired earlier at the cost of damage. At charge levels 1 and 2, the projectile will do 60% and 80% of its full damage per hit. At full charge, the shot has slight homing capabilities, and will bend towards the enemy that is nearest to the cursor. The projectile is also able to pierce 2 enemies at full charge. Killing an enemy with Energy shot refunds 30% of the Ki spent on charging up the attack.
 # Unlock Conditions
+The criteria for unlocking Energy Shot is:
+- Having 2300 Permanent Ki
+- Mastering Ki Blast
 
-# Notes
-![[Pasted image 20261230062840.png]]
+Afterwards, Energy Shot will be available in the skills menu immediately.
+# Notes & Tips
+- The attack inherits the name and color from the user's trait, similar to 
+- Since it can pierce enemies and has a burst on impact, it can be used on small hordes of enemies.

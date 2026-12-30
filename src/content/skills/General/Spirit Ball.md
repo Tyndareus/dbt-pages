@@ -26,34 +26,30 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 30 (Ki)
           
         - label: Ki
-          values:
-            - Check per second
-            - Check Fully Charged
+          value: 220
           
         - label: Projectile Speed
-          value: Check
+          value: 35
           
         - label: Knockback
-          value: Check
+          value: 3
 
     - title: Stats (Mastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 37 (Ki)
           
         - label: Ki
-          values:
-            - Check per second
-            - Check Fully Charged
+          value: 165
            
         - label: Projectile Speed
-          value: Check
+          value: 35
           
         - label: Knockback
-          value: Check
+          value: 3
 ---
 # Overview
 

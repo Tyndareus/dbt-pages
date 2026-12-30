@@ -56,8 +56,8 @@ Dodon Ray is a beam type projectile that can pierce through enemies. It fires on
 
 Every trait has access to it. Upon mastery, the title "(Mastered)" will be added at the end of the attack name.
 # Unlock 
-The criteria for unlocking Energy Wave is:
-- Having 15,000 Permanent Ki.
+The criteria for unlocking Dodon Ray is:
+- Having 650 Permanent Ki.
 
 Afterwards, it will be automatically available in your skill menu.
 # Notes and Tips

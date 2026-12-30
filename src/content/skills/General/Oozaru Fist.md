@@ -10,7 +10,7 @@ infobox:
   caption: Oozaru Fist Sprite
   fields:
     - label: Attack Type
-      value: Charged Beam
+      value: Ultimate
       
     - label: Traits
       values: 
@@ -26,40 +26,40 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 100 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 94 per second
+            - 94 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 1s
           
         - label: Projectile Speed
-          value: Check
+          value: 35
           
         - label: Knockback
-          value: Check
+          value: 3
 
     - title: Stats (Mastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 125 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 70 per second
+            - 70 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 1s
            
         - label: Projectile Speed
-          value: Check
+          value: 35
           
         - label: Knockback
-          value: Check
+          value: 3
 ---
 # Overview
 

@@ -5,12 +5,13 @@ description: Teleportation using Ki Signatures
 published: 2026-12-26
 categories: 
   - general
+
 infobox:
   icon: InstantTransmission
-  caption: Ki Blast Sprite
+  caption: Instant Transmission Sprite
   
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Blast Projectile
       
     - label: Traits
@@ -24,6 +25,7 @@ infobox:
         - Ancient
 ---
 # Overview
+Instant Transmission is the last utility skill taught by Goku. It allows the user to teleport to any ally, NPC or Ki Beacon, at the cost of Ki. 
 # Unlock Conditions
 The criteria for unlocking Instant Transmission is:
 - Reaching Hardmode
