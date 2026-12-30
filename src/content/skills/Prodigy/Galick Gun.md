@@ -3,8 +3,10 @@ title: Galick Gun
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - prodigy
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: GalickGunBeam
   caption: Galick Gun Sprite
   fields:
     - label: Attack Type

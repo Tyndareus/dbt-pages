@@ -3,8 +3,10 @@ title: Gigantic Omega
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - legendary-primal
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: GiganticOmegaBeam
   caption: Gigantic Omega Sprite
   fields:
     - label: Attack Type

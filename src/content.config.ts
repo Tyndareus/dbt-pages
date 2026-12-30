@@ -53,7 +53,9 @@ const traits = defineCollection({
 });
 
 const forms = defineCollection({
-  schema: articleSchema
+  schema: articleSchema.extend({
+    categories: z.array(z.string()).optional()
+  })
 });
 
 const items = defineCollection({
@@ -69,7 +71,9 @@ const npcs = defineCollection({
 });
 
 const skills = defineCollection({
-  schema: articleSchema
+  schema: articleSchema.extend({
+    categories: z.array(z.string()).optional()
+  })
 });
 
 const updates = defineCollection({

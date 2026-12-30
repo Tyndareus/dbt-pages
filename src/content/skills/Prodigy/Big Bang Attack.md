@@ -3,6 +3,8 @@ title: Big Bang Attack
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - prodigy
 infobox:
   icon: BigBangAttack
   caption: Big Bang Attack Sprite

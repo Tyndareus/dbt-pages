@@ -3,6 +3,8 @@ title: Energy Blade
 author: Errick-Schumacher-Kennedy
 description: A Melee Ki Attack
 published: 2026-12-26
+categories: 
+  - general
 infobox:
   icon: EnergyBlade
   caption: Energy Blade Sprite

@@ -3,8 +3,10 @@ title: Kamehameha x10 FP
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - primal
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: Kamehamehax10FPBeam
   caption: Kamehameha x10 FP Sprite
   fields:
     - label: Attack Type

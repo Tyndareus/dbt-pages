@@ -3,8 +3,10 @@ title: Trap Shooter
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - legendary
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: TrapShooter
   caption: Trap Shooter Sprite
   fields:
     - label: Attack Type

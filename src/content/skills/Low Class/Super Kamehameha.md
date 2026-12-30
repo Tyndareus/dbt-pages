@@ -3,8 +3,10 @@ title: Super Kamehameha
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - low-class
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: SuperKamehamehaBeam
   caption: Super Kamehameha Sprite
   fields:
     - label: Attack Type
