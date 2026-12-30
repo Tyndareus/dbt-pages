@@ -4,7 +4,7 @@ author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 categories: 
-  - general
+  - legendary
 infobox:
   icon: DestructoDisc
   caption: Destructo Disc Sprite
