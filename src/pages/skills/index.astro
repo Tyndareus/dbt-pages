@@ -12,7 +12,8 @@ const entries = skills.map(skill => ({
 	id: skill.id.replace(/\.md$/, ""),
 	title: skill.data.title,
 	description: skill.data.description,
-	href: `${base}skills/${skill.id.replace(/\.md$/, "")}/`
+	href: `${base}skills/${skill.id.replace(/\.md$/, "")}/`,
+	icon: skill.data.infobox?.icon
 }));
 
 const categories = buildCategoryTree(entries);

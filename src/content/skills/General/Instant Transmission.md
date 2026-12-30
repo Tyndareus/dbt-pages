@@ -5,7 +5,7 @@ description: Teleportation using Ki Signatures
 published: 2026-12-26
 
 infobox:
-  icon: Ki Blast
+  icon: InstantTransmission
   caption: Ki Blast Sprite
   
   fields:

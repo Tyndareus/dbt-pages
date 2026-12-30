@@ -5,7 +5,7 @@ description: The First Ki Attack
 published: 2026-12-26
 
 infobox:
-  icon: Ki Blast
+  icon: ProdigyKiBlast
   caption: Ki Blast Sprite
   
   fields:

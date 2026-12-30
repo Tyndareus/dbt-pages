@@ -64,6 +64,10 @@ const quests = defineCollection({
   schema: articleSchema
 });
 
+const npcs = defineCollection({
+  schema: articleSchema
+});
+
 const skills = defineCollection({
   schema: articleSchema
 });
@@ -90,7 +94,8 @@ export const collections = {
   traits, 
   forms, 
   items, 
-  quests, 
+  quests,
+  npcs, 
   skills,
   updates
 };

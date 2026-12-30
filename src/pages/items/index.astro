@@ -12,7 +12,8 @@ const entries = items.map(item => ({
 	id: item.id.replace(/\.md$/, ""),
 	title: item.data.title,
 	description: item.data.description,
-	href: `${base}items/${item.id.replace(/\.md$/, "")}/`
+	href: `${base}items/${item.id.replace(/\.md$/, "")}/`,
+	icon: item.data.infobox?.icon
 }));
 
 const categories = buildCategoryTree(entries);
