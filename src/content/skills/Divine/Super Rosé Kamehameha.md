@@ -21,7 +21,12 @@ infobox:
           value: 42 (Ki)
           
         - label: Ki
-          value: 252 per second<br>2016 Fully Charged
+          values:
+            - 252 per second
+            - 2016 Fully Charged
+        
+        - label: Charge Time
+          value: 8s
           
         - label: Projectile Speed
           value: 5
@@ -36,8 +41,11 @@ infobox:
           
         - label: Ki
           values:
-           - 189 per second
-           - 1512 Fully Charged
+            - 189 per second
+            - 1512 Fully Charged
+        
+        - label: Charge Time
+          value: 8s
            
         - label: Projectile Speed
           value: 5

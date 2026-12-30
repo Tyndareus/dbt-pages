@@ -24,28 +24,44 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: 12 (Ki)
+          value: Check (Ki)
           
         - label: Ki
-          value: 120 per second<br>360 Fully Charged
+          values:
+            - Check per second
+            - Check Fully Charged
+        
+        - label: Charge Time
+          value: 1s
           
         - label: Projectile Speed
-          value: 5
+          value: Check
           
         - label: Knockback
-          value: 2
+          value: Check
 
     - title: Stats (Mastered)
       fields:
         - label: Damage
-          value: 15 (Ki)
+          value: Check (Ki)
           
         - label: Ki
-          value: 90 per second<br>270 Fully Charged
+          values:
+            - Check per second
+            - Check Fully Charged
+        
+        - label: Charge Time
+          value: 7s
            
         - label: Projectile Speed
-          value: 5
+          value: Check
           
         - label: Knockback
-          value: 2
+          value: Check
 ---
+# Overview
+Energy Shot is a Charged Blast Projectile. 
+# Unlock Conditions
+
+# Notes
+![[Pasted image 20261230062840.png]]

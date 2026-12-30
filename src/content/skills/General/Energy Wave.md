@@ -27,7 +27,9 @@ infobox:
           value: 12 (Ki)
           
         - label: Ki
-          value: 120 per second<br>360 Fully Charged
+          values:
+            - 120 per second
+            - 360 Fully Charged
         
         - label: Charge Time
           value: 3s
@@ -44,7 +46,9 @@ infobox:
           value: 15 (Ki)
           
         - label: Ki
-          value: 90 per second<br>270 Fully Charged
+          values:
+            - 90 per second
+            - 270 Fully Charged
            
         - label: Charge Time
           value: 3s
@@ -69,11 +73,6 @@ Energy Wave is the first chargeable beam that all traits have access to. Upon ho
 The criteria for unlocking Energy Wave is:
 - Having 800 Permanent Ki
 Upon fulfilling this criteria, Energy Wave will be immediately unlocked and accessible.
-# Mastery
-Upon mastery, Energy Wave will show "(Mastered)" at the end of the attack name when equipped.
-The table below details the changes in damage and ki cost at 500 Permanent Ki.
 
-| Properties | Mastered Values                       |
-| ---------- | ------------------------------------- |
-| Damage     | 15 (Ki)                               |
-| Ki Cost    | -90 per second<br>-270 at Full Charge |
+# Notes
+- Energy Wave's mastery is a pre-requisite for other attacks. 

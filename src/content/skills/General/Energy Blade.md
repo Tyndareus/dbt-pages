@@ -28,6 +28,9 @@ infobox:
           
         - label: Ki
           value: 84 per cast
+        
+        - label: Charge Time
+          value: 1s
           
         - label: Projectile Speed
           value: 1
@@ -56,12 +59,8 @@ Energy Blade is a close-range Ki attack that slices in a short distance towards 
 # Unlock 
 The criteria for unlocking Energy Blade is:
 - Having 15,000 Permanent Ki
-Upon fulfilling this criteria, Energy Wave will be immediately unlocked and accessible.
-# Mastery
-Upon mastery, Ki Blast will show "(Mastered)" at the end of the attack name when equipped.
-The table below details the changes in damage and ki cost at 500 Permanent Ki.
 
-| Properties | Values       |
-| ---------- | ------------ |
-| Damage     | 74 (Ki)      |
-| Ki Cost    | -63 per cast |
+Afterwards, it will be automatically available in your skill menu.
+# Notes and Tips
+- Since the only requirement for this attack is having 15,000 Permanent Ki, the attack is technically obtainable even before Hardmode.
+- This move is able to hit all mobs within its range, so it is great for dealing with hordes.

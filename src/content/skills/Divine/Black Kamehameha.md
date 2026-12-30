@@ -21,7 +21,9 @@ infobox:
           value: 20 (Ki)
           
         - label: Ki
-          value: 105 per second<br>735 Fully Charged
+          values:
+            - 105 per second
+            - 735 Fully Charged
         
         - label: Charge Time
           value: 7s
@@ -38,9 +40,9 @@ infobox:
           value: 25 (Ki)
           
         - label: Ki
-          values: 
-          - 78 per second
-          - 546 Fully Charged
+          values:
+            - 78 per second
+            - 546 Fully Charged
           
         - label: Charge Time
           value: 7s
