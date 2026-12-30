@@ -13,7 +13,8 @@ const entries = forms.map(form => ({
 	title: form.data.title,
 	description: form.data.description,
 	href: `${base}forms/${form.id.replace(/\.md$/, "")}/`,
-	icon: form.data.infobox?.icon
+	icon: form.data.infobox?.icon,
+	categories: form.data.categories ?? []
 }));
 
 const categories = buildCategoryTree(entries);

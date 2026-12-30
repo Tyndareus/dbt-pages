@@ -3,7 +3,8 @@ title: Instant Transmission
 author: Errick-Schumacher-Kennedy
 description: Teleportation using Ki Signatures
 published: 2026-12-26
-
+categories: 
+  - general
 infobox:
   icon: InstantTransmission
   caption: Ki Blast Sprite

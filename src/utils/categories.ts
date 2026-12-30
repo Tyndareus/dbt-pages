@@ -4,6 +4,7 @@ export interface CategoryEntry {
 	description: string;
 	href: string;
   icon?: string;
+  categories?: string[];
 }
 
 export interface CategoryNode {
@@ -25,34 +26,46 @@ export function buildCategoryTree(entries: CategoryEntry[]): CategoryNode {
     children: []
   };
 
-  for (const entry of entries) {
-    const segments = entry.id.split("/");
-    const categories = segments.slice(0, -1);
-
-    let current = root;
-
-    for (const category of categories) {
-      let child = current.children.find(
-        node => node.path.split("/").at(-1) === category
-      );
-
-      if (!child) {
-        const path = current.path ? `${current.path}/${category}` : category;
-
-        child = {
-          name: formatCategoryName(category),
-          path,
-          entries: [],
-          children: []
-        };
-
-        current.children.push(child);
-      }
-
-      current = child;
+  for(const entry of entries) {
+    if(!entry.categories?.length) {
+      root.entries.push(entry);
+      continue;
     }
 
-    current.entries.push(entry);
+    const categories = [ ... new Set(entry.categories) ];
+
+    for (const categoryPath of categories) {
+      const segments = categoryPath.split("/").map(segment => segment.trim()).filter(Boolean);
+
+      if(segments.length === 0) {
+        root.entries.push(entry);
+        continue;
+      }
+
+      let current = root;
+
+      for(const segment of segments) {
+        const path = current.path
+          ? `${current.path}/${segment}`
+          : segment;
+
+        let child = current.children.find(node => node.path === path);
+        if(!child) {
+          child = {
+            name: formatCategoryName(segment),
+            path,
+            entries: [],
+            children: []
+          };
+
+          current.children.push(child);
+        }
+
+        current = child;
+      }
+
+      current.entries.push(entry);
+    }
   }
 
   function sortNode(node: CategoryNode) {

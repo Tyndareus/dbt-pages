@@ -3,6 +3,8 @@ title: Desastre Eraser
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - ancient
 infobox:
   icon: DesastreEraserBeam
   caption: Desastre Eraser Sprite

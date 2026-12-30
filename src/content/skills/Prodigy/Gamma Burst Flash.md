@@ -3,8 +3,10 @@ title: Gamma Burst Flash
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - prodigy
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: GammaBurstFlashBeam
   caption: Gamma Burst Flash Sprite
   fields:
     - label: Attack Type

@@ -3,8 +3,10 @@ title: Desastre Claw
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories: 
+  - ancient
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: DesastreClaw
   caption: Desastre Claw Sprite
   fields:
     - label: Attack Type

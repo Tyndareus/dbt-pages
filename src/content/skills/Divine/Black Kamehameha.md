@@ -3,6 +3,8 @@ title: Black Kamehameha
 author: Errick-Schumacher-Kennedy
 description: The First Divine Beam Attack
 published: 2026-12-26
+categories:
+  - Divine
 infobox:
   icon: BlackKamehamehaBeam
   caption: Black Kamehameha Sprite

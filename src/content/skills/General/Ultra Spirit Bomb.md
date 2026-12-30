@@ -3,6 +3,8 @@ title: Ultra Spirit Bomb
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - general
 infobox:
   icon: UltraSpiritBomb
   caption: Ultra Spirit Bomb Sprite

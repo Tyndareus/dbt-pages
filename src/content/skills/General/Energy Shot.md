@@ -3,6 +3,8 @@ title: Energy Shot
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories: 
+  - general
 infobox:
   icon: ProdigyEnergyShot
   caption: Energy Shot Sprite

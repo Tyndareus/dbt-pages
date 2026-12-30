@@ -3,7 +3,8 @@ title: Explosive Wave
 author: Errick-Schumacher-Kennedy
 description: The Power to pushback enemies and their projectiles.
 published: 2026-12-26
-
+categories: 
+  - general
 infobox:
   icon: ExplosiveWave
   caption: Flight Sprite

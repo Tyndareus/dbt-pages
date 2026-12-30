@@ -3,6 +3,8 @@ title: Super Rosé Kamehameha
 author: Errick-Schumacher-Kennedy
 description: The First Divine Beam Attack
 published: 2026-12-26
+categories:
+  - Divine
 infobox:
   icon: SuperRoseKamehamehaBeam
   caption: Super Rosé Kamehameha Sprite

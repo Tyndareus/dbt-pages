@@ -3,7 +3,8 @@ title: Flight
 author: Errick-Schumacher-Kennedy
 description: The abiility to harness Ki for Flight
 published: 2026-12-26
-
+categories: 
+  - general
 infobox:
   icon: Flight
   caption: Flight Sprite

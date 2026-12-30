@@ -3,8 +3,11 @@ title: Eraser Cannon
 author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
+categories:
+  - legendary
+  - legendary-primal
 infobox:
-  image: /dbt-pages/images/forms/super-saiyan.png
+  icon: EraserCannon
   caption: Eraser Cannon Sprite
   fields:
     - label: Attack Type
