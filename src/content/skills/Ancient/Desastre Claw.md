@@ -38,7 +38,8 @@ infobox:
         - label: Damage
           value: 110 (Ki)
           
-        - values:
+        - label: Ki
+		- values:
             - 231 on Cast
             - 40 per second
            
