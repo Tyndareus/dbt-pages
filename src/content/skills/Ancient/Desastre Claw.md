@@ -39,7 +39,7 @@ infobox:
           value: 110 (Ki)
           
         - label: Ki
-		- values:
+          values:
             - 231 on Cast
             - 40 per second
            
