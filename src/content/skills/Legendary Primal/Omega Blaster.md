@@ -9,7 +9,7 @@ infobox:
   icon: OmegaBlaster
   caption: Omega Blaster Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits

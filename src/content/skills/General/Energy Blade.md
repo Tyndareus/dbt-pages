@@ -9,7 +9,7 @@ infobox:
   icon: EnergyBlade
   caption: Energy Blade Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Blast
       
     - label: Traits
@@ -66,3 +66,4 @@ Afterwards, it will be automatically available in your skill menu.
 # Notes and Tips
 - Since the only requirement for this attack is having 15,000 Permanent Ki, the attack is technically obtainable even before Hardmode.
 - This move is able to hit all mobs within its range, so it is great for dealing with hordes.
+- Despite it being a short range attack, it is actually a blast projectile.

@@ -9,7 +9,7 @@ infobox:
   icon: DesastreEraserBeam
   caption: Desastre Eraser Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits

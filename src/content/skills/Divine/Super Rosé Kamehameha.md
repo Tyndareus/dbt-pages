@@ -9,7 +9,7 @@ infobox:
   icon: SuperRoseKamehamehaBeam
   caption: Super Rosé Kamehameha Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits
@@ -25,7 +25,7 @@ infobox:
         - label: Ki
           values:
             - 252 per second
-            - 2016 Fully Charged
+            - 2,016 Fully Charged
         
         - label: Charge Time
           value: 8s
@@ -44,7 +44,7 @@ infobox:
         - label: Ki
           values:
             - 189 per second
-            - 1512 Fully Charged
+            - 1,512 Fully Charged
         
         - label: Charge Time
           value: 8s
@@ -80,4 +80,4 @@ The table below details the changes in damage and ki cost at 500 Permanent Ki.
 | Properties | Mastered Values                         |
 | ---------- | --------------------------------------- |
 | Damage     | 52 (Ki)                                 |
-| Ki Cost    | -189 per second<br>-1512 at Full Charge |
+| Ki Cost    | -189 per second<br>-1,512 at Full Charge |

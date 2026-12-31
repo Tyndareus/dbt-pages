@@ -10,7 +10,7 @@ infobox:
   icon: EraserCannon
   caption: Eraser Cannon Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits

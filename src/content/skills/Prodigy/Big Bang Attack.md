@@ -9,7 +9,7 @@ infobox:
   icon: BigBangAttack
   caption: Big Bang Attack Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits

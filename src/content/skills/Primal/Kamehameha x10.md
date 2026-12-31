@@ -9,7 +9,7 @@ infobox:
   icon: Kamehamehax10Beam
   caption: Kamehameha x10 Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits

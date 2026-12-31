@@ -11,7 +11,7 @@ infobox:
   caption: Ki Blast Sprite
   
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Blast Projectile
       
     - label: Traits

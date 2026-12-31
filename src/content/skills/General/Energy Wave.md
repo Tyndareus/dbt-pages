@@ -9,7 +9,7 @@ infobox:
   icon: EnergyWaveBeam
   caption: Energy Wave Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits

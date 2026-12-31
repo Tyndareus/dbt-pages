@@ -9,7 +9,7 @@ infobox:
   icon: GiganticOmegaStormBeam
   caption: Gigantic Omega Storm Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits

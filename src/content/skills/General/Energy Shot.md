@@ -9,8 +9,8 @@ infobox:
   icon: ProdigyEnergyShot
   caption: Energy Shot Sprite
   fields:
-    - label: Attack Type
-      value: Charged Beam
+    - label: Skill Type
+      value: Charged Blast Projectile
       
     - label: Traits
       values: 
@@ -65,7 +65,7 @@ infobox:
 Energy Shot is a Charged Blast Projectile. When holding attack, a ball of energy forms around your hand. When the attack button is released, a ball of energy is shot towards the cursor. Upon hitting an entity, the Energy Shot bursts, dealing 50% of the projectile's damage to enemies behind it. At higher charge levels, the burst becomes larger. The attack has 3 charge levels, and can be fired earlier at the cost of damage. At charge levels 1 and 2, the projectile will do 60% and 80% of its full damage per hit. At full charge, the shot has slight homing capabilities, and will bend towards the enemy that is nearest to the cursor. The projectile is also able to pierce 2 enemies at full charge. Killing an enemy with Energy shot refunds 30% of the Ki spent on charging up the attack.
 # Unlock Conditions
 The criteria for unlocking Energy Shot is:
-- Having 2300 Permanent Ki
+- Having 2,300 Permanent Ki
 - Mastering Ki Blast
 
 Afterwards, Energy Shot will be available in the skills menu immediately.

@@ -9,7 +9,7 @@ infobox:
   icon: DodonRay
   caption: Dodon Ray Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Beam Projectile
       
     - label: Traits

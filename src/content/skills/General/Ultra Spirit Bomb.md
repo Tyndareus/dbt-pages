@@ -9,8 +9,8 @@ infobox:
   icon: UltraSpiritBomb
   caption: Ultra Spirit Bomb Sprite
   fields:
-    - label: Attack Type
-      value: Charged Beam
+    - label: Skill Type
+      value: Ultimate
       
     - label: Traits
       values: 

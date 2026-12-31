@@ -33,7 +33,7 @@ The criteria for unlocking Flight is:
 - Reaching Hardmode
 Afterwards, talk to Goku to learn Flight.
 # Mastery
-At Level 1, the Ki drain for flight is Check/s. The default speed is 16mph, and 28mph when charging.
+At Level 1, the Ki drain for flight is 2,040/s, and 2,248/ when charging (+20% ki drain when charging). The default speed is 16mph, and 28mph when charging.
 
 Flight Level 2 is unlocked after talking to Goku defeating one mechanical boss. Level 2 reduces the Ki drain by 50% and increases the speed of Flight by 10%. 
 

@@ -9,7 +9,7 @@ infobox:
   icon: TrueKamehamehaBeam
   caption: True Kamehameha Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits
@@ -26,40 +26,40 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 50 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 280 per second
+            - 2,240 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 8s
           
         - label: Projectile Speed
-          value: Check
+          value: 5
           
         - label: Knockback
-          value: Check
+          value: 2
 
     - title: Stats (Mastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 62 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 210 per second
+            - 1,680 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 8s
            
         - label: Projectile Speed
-          value: Check
+          value: 5
           
         - label: Knockback
-          value: Check
+          value: 2
 ---
 # Overview
 

@@ -9,7 +9,7 @@ infobox:
   icon: BlackKamehamehaBeam
   caption: Black Kamehameha Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Beam
       
     - label: Traits
@@ -67,7 +67,7 @@ Black Kamehameha is a Divine Trait exclusive chargeable beam. Upon holding attac
 
 # Unlock 
 The criteria for unlocking Black Kamehameha is:
-- Having 4000 Permanent Ki
+- Having 4,000 Permanent Ki
 - Mastery of Energy Wave
 Upon fulfilling this criteria, Black Kamehameha will be immediately unlocked and accessible.
 # Mastery

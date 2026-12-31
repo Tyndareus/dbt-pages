@@ -9,7 +9,7 @@ infobox:
   icon: OozaruFist
   caption: Oozaru Fist Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Ultimate
       
     - label: Traits

@@ -4,12 +4,12 @@ author: Errick-Schumacher-Kennedy
 description: The First Beam Attack
 published: 2026-12-26
 categories: 
-  - legendary
+  - general
 infobox:
   icon: DestructoDisc
   caption: Destructo Disc Sprite
   fields:
-    - label: Attack Type
+    - label: Skill Type
       value: Charged Blast Projectile
       
     - label: Traits
