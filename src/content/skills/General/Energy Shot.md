@@ -1,7 +1,7 @@
 ---
 title: Energy Shot
 author: Errick-Schumacher-Kennedy
-description: The First Beam Attack
+description: Charged Piercing Shot
 published: 2026-12-26
 categories: 
   - general
@@ -35,6 +35,9 @@ infobox:
         
         - label: Charge Time
           value: 1.5s
+        
+        - label: Charge Level
+          value: 1
           
         - label: Projectile Speed
           value: 28
@@ -54,6 +57,9 @@ infobox:
         
         - label: Charge Time
           value: 1.5s
+        
+        - label: Charge Level
+          value: 1
            
         - label: Projectile Speed
           value: 28

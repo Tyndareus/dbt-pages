@@ -1,7 +1,7 @@
 ---
 title: Spirit Bomb
-author: Errick-Schumacher-Kennedy
-description: "Please! Lend me your energy!"
+author: Kill me
+description: Please! Lend me your energy!
 published: 2026-12-26
 categories:
   - general
@@ -11,9 +11,8 @@ infobox:
   fields:
     - label: Skill Type
       value: Ultimate
-      
     - label: Traits
-      values: 
+      values:
         - Divine
         - Low Class
         - Prodigy
@@ -21,47 +20,41 @@ infobox:
         - Legendary
         - Legendary Primal
         - Ancient
-
   sections:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
           value: 148 (Ki)
-          
         - label: Ki
           values:
             - 320 per second
             - 1,600 Charge Level 1
             - 3,200 Charge Level 2
             - 4,800 Fully Charged
-        
         - label: Charge Time
           value: 15s
-          
+        - label: Charge Level
+          value: 3
         - label: Projectile Speed
           value: 4
-          
         - label: Knockback
           value: 1
-
     - title: Stats (Mastered)
       fields:
         - label: Damage
           value: 185 (Ki)
-          
         - label: Ki
           values:
             - 240 per second
             - 1,200 Charge Level 1
             - 2,400 Charge Level 2
             - 3,600 Fully Charged
-        
         - label: Charge Time
           value: 15s
-           
+        - label: Charge Level
+          value: 3
         - label: Projectile Speed
           value: 4
-          
         - label: Knockback
           value: 1
 ---

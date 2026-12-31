@@ -30,6 +30,9 @@ infobox:
         - label: Charge Time
           value: 7s
         
+        - label: Charge Level
+          value: 3
+        
         - label: Projectile Speed
           value: 5
           
@@ -48,6 +51,9 @@ infobox:
           
         - label: Charge Time
           value: 7s
+        
+        - label: Charge Level
+          value: 3
            
         - label: Projectile Speed
           value: 5
@@ -70,11 +76,3 @@ The criteria for unlocking Black Kamehameha is:
 - Having 4,000 Permanent Ki
 - Mastery of Energy Wave
 Upon fulfilling this criteria, Black Kamehameha will be immediately unlocked and accessible.
-# Mastery
-Upon mastery, Energy Wave will show "(Mastered)" at the end of the attack name when equipped.
-The table below details the changes in damage and ki cost at 500 Permanent Ki.
-
-| Properties | Mastered Values                       |
-| ---------- | ------------------------------------- |
-| Damage     | 25 (Ki)                               |
-| Ki Cost    | -78 per second<br>-546 at Full Charge |

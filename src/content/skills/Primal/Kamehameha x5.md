@@ -29,6 +29,9 @@ infobox:
         
         - label: Charge Time
           value: Checks
+        
+        - label: Charge Level
+          value: 3
           
         - label: Projectile Speed
           value: Check
@@ -48,6 +51,9 @@ infobox:
         
         - label: Charge Time
           value: Checks
+        
+        - label: Charge Level
+          value: 3
            
         - label: Projectile Speed
           value: Check

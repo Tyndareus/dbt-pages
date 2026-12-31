@@ -35,6 +35,9 @@ infobox:
         
         - label: Charge Time
           value: 3s
+        
+        - label: Charge Level
+          value: 3
          
         - label: Projectile Speed
           value: 5
@@ -75,6 +78,3 @@ Energy Wave is the first chargeable beam that all traits have access to. Upon ho
 The criteria for unlocking Energy Wave is:
 - Having 800 Permanent Ki
 Upon fulfilling this criteria, Energy Wave will be immediately unlocked and accessible.
-
-# Notes
-- Energy Wave's mastery is a pre-requisite for other attacks. 

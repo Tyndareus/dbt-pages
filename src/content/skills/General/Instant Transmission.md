@@ -1,7 +1,7 @@
 ---
 title: Instant Transmission
 author: Errick-Schumacher-Kennedy
-description: Teleportation using Ki Signatures
+description: Teleportation using Ki
 published: 2026-12-26
 categories: 
   - general
@@ -38,12 +38,3 @@ At level 1, Instant Transmission works similarly to a Wormhole Potion. By left c
 Level 2 of Instant Transmission is unlocked by talking to Goku after beating Plantera. This reduces the teleporting Ki cost by 25% from 1,000 Ki to 750 Ki.
 
 Level 3 of Instant Transmission is unlocked by talking to Goku after beating Golem. This unlocked the ability to use Instant Transmission like the Rod of Discord. By pressing the Instant Transmission button anywhere on the screen or the fullscreen map, the player will to their destination. The Ki cost of Instant Transmission rises with every consecutive use within 2 seconds.
-
-
-
-
-
-
-
-
-![[Pasted image 20261230105704.png]]

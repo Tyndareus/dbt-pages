@@ -1,7 +1,7 @@
 ---
 title: Destructo Disc
 author: Errick-Schumacher-Kennedy
-description: The First Beam Attack
+description: Infinite Piercing Disc
 published: 2026-12-26
 categories: 
   - general
@@ -36,6 +36,9 @@ infobox:
         - label: Charge Time
           value: 1s
         
+        - label: Charge Levels
+          value: 1
+        
         - label: Projectile Speed
           value: 20
           
@@ -54,6 +57,9 @@ infobox:
         
         - label: Charge Time
           value: 1s
+        
+        - label: Charge Level
+          value: 1
            
         - label: Projectile Speed
           value: 20

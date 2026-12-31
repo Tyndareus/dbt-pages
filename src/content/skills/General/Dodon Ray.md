@@ -1,7 +1,7 @@
 ---
 title: Dodon Ray
 author: Errick-Schumacher-Kennedy
-description: The First Beam Attack
+description: Piercing Beam Shot
 published: 2026-12-26
 categories: 
   - general

@@ -1,7 +1,7 @@
 ---
 title: Oozaru Fist
 author: Errick-Schumacher-Kennedy
-description: The First Beam Attack
+description: The Power of the Great Ape courses through your fist.
 published: 2026-12-26
 categories:
   - general
@@ -35,6 +35,9 @@ infobox:
         
         - label: Charge Time
           value: 1s
+        
+        - label: Charge Level
+          value: 1
           
         - label: Projectile Speed
           value: 35
@@ -54,6 +57,9 @@ infobox:
         
         - label: Charge Time
           value: 1s
+        
+        - label: Charge Level
+          value: 1
            
         - label: Projectile Speed
           value: 35
@@ -62,8 +68,12 @@ infobox:
           value: 3
 ---
 # Overview
+Oozaru Fist is a Melee Ultimate skill. When the attack button is held, the spirit of a Great Ape glows behind the user, and the user is coated in a glowing blue aura. When the attack is fully charged, the user's fist is enveloped in a blue light, and the Great Ape's mouth opens. Upon releasing the attack, the user charges in the direction of the cursor through any enemy in its path up to 40 tiles, letting out a roar. The damage of the skill increases by 10% with every consecutive hit.
 
 # Unlock Conditions
-
-# Notes
-![[Pasted image 20261230063445.png]]
+The criteria for unlocking Oozaru Fist is:
+- Completing Roshi's 6th quest
+	- Kill Great Ape
+ 
+# Notes & Tips
+- The Oozaru Fist is able to pierce infinitely and deal more damage infinitely, making it good for groups of enemies.

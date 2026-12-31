@@ -12,39 +12,55 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Beam
+      
     - label: Traits
-      values:
+      values: 
         - Legendary
+
   sections:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
           value: Check (Ki)
+          
         - label: Ki
           values:
             - Check per second
             - Check Fully Charged
+        
         - label: Charge Time
           value: Checks
+        
+        - label: Charge Level
+          value: 3
+          
         - label: Projectile Speed
           value: Check
+          
         - label: Knockback
           value: Check
+
     - title: Stats (Mastered)
       fields:
         - label: Damage
           value: Check (Ki)
+          
         - label: Ki
           values:
             - Check per second
             - Check Fully Charged
+        
         - label: Charge Time
           value: Checks
+        
+        - label: Charge Level
+          value: 3
+           
         - label: Projectile Speed
           value: Check
+          
         - label: Knockback
           value: Check
-category: Legendary Primal
 ---
 # Overview
 

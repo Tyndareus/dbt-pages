@@ -1,7 +1,7 @@
 ---
 title: Desastre Eraser
 author: Errick-Schumacher-Kennedy
-description: The First Beam Attack
+description: An Ancient Beam Attack 
 published: 2026-12-26
 categories:
   - ancient
@@ -20,38 +20,53 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 24 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 150 per second
+            - 1125 Full Charge
         
         - label: Charge Time
-          value: Checks
+          value: 7.5s
+        
+        - label: Charge Level
+          value: 3
           
         - label: Projectile Speed
-          value: Check
+          value: 5
           
         - label: Knockback
-          value: Check
+          value: 2
 
     - title: Stats (Mastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 30 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 112 per second
+            - 840 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 7.5s
+        
+        - label: Charge Level
+          value: 3
            
         - label: Projectile Speed
-          value: Check
+          value: 5
           
         - label: Knockback
-          value: Check
+          value: 2
 ---
+# Overview
+Desastre Eraser is an Ancient Exclusive charged beam attack. When held, the user summons two Desastre Claws above their head. Upon holding attack, Desastre Eraser will charge in between the Claws, consuming Ki as the button is held. The attack has 3 charge levels, and can be fired earlier at the cost of damage. At charge levels 1 and 2, the beam will do 60% and 80% of its full damage per hit.
+# Unlock Conditions 
+The criteria to unlock Desastre Eraser is:
+- Unlocking Super Saiyan (Evil)
+	- Reach Hardmode
+	- Deal 25% to an active boss
+
+After unlocking Super Saiyan (Evil), Desastre Eraser will be unlocked.
