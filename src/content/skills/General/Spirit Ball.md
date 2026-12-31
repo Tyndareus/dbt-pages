@@ -1,7 +1,7 @@
 ---
 title: Spirit Ball
 author: Errick-Schumacher-Kennedy
-description: The First Beam Attack
+description: A Tracking Ball of Energy
 published: 2026-12-26
 categories:
   - general
