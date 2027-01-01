@@ -1,13 +1,13 @@
 ---
 title: Gigantic Roar
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: The First Beam Attack
 published: 2026-12-26
 categories:
   - legendary
 infobox:
   icon: GiganticRoarBeam
-  caption: Gigantic Omega Storm Sprite
+  caption: Gigantic Roar Sprite
   fields:
     - label: Skill Type
       value: Charged Beam
@@ -20,50 +20,61 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 45 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 1,000 per second
+            - 1,000 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 1s
         
         - label: Charge Level
-          value: 3
+          value: 1
           
-        - label: Projectile Speed
-          value: Check
+        - label: Speed
+          value: 10
           
         - label: Knockback
-          value: Check
+          value: 2
+          
+        - label: Immunity Frames
+          value: 10
 
     - title: Stats (Mastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 56 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 750 per second
+            - 750 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 1s
         
         - label: Charge Level
-          value: 3
+          value: 1
            
-        - label: Projectile Speed
-          value: Check
+        - label: Speed
+          value: 10
           
         - label: Knockback
-          value: Check
+          value: 2
+          
+        - label: Immunity Frames
+          value: 10
 ---
 # Overview
+Gigantic Roar is a Legendary Trait exclusive chargeable beam. Upon holding attack, Gigantic Roar will charge up, consuming Ki as the button is held. The attack only has 1 charge level. When fired, the beam travels towards the cursor, and when the beam collides with a tile, it causes 10 tile radius explosions to occur at the collision.
 
 # Unlock Conditions
+The criteria for unlocking Gigantic Roar is:
+- Unlocking Full Power Super Saiyan
+	- Master Super Saiyan C-Type
+	- Defeat Lunatic Cultist
+	- Drop to 50% Health in a boss fight with Super Saiyan C-Type active 
 
-# Notes
-![[Pasted image 20261230063558.png]]![[Pasted image 20261230063515.png]]
+Upon transforming into Full Power Super Saiyan, Gigantic Roar will be immediately unlocked and accessible.

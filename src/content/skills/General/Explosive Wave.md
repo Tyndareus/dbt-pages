@@ -1,6 +1,6 @@
 ---
 title: Explosive Wave
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: The Power to pushback enemies and their projectiles.
 published: 2026-12-26
 categories: 
@@ -8,7 +8,7 @@ categories:
 
 infobox:
   icon: ExplosiveWave
-  caption: Flight Sprite
+  caption: Explosive Wave Sprite
   
   fields:
     - label: Skill Type
@@ -32,5 +32,5 @@ The criteria to unlock Explosive Wave is:
 	- Kill 5 Antlions
 
 Afterwards, talking to Roshi will unlock Explosive Wave.
-# Notes
+# Notes & Tips
 - Explosive Wave has a short wind-up animation before taking effect, thus it is best to predict enemy attacks before using it to reflect projectiles.

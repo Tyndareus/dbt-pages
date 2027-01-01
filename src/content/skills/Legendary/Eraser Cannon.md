@@ -1,6 +1,6 @@
 ---
 title: Eraser Cannon
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: The First Beam Attack
 published: 2026-12-26
 categories:
@@ -11,7 +11,7 @@ infobox:
   caption: Eraser Cannon Sprite
   fields:
     - label: Skill Type
-      value: Charged Beam
+      value: Charged Blast Projectile
       
     - label: Traits
       values: 
@@ -22,50 +22,63 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 90 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 360 per second
+            - 240 Charge Level 1
+            - 480 Charge Level 2
+            - 720 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 2s
         
         - label: Charge Level
           value: 3
           
-        - label: Projectile Speed
-          value: Check
+        - label: Speed
+          value: 30
           
         - label: Knockback
-          value: Check
+          value: 6
 
     - title: Stats (Mastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 112 (Ki)
           
         - label: Ki
           values:
-            - Check per second
-            - Check Fully Charged
+            - 270 per second
+            - 180 Charge Level 1
+            - 360 Charge Level 2
+            - 540 Fully Charged
         
         - label: Charge Time
-          value: Checks
+          value: 2s
         
         - label: Charge Level
           value: 3
            
-        - label: Projectile Speed
-          value: Check
+        - label: Speed
+          value: 30
           
         - label: Knockback
-          value: Check
+          value: 6
 ---
 # Overview
-
+Eraser Cannon is a chargeable blast projectile available to Legendary and Legendary Primal Traits. Upon holding attack, Eraser Cannon will charge up, consuming Ki as the button is held. When released at full charge, a ball of energy will be released, dealing damage in a 10 tile radius. The attack has 3 charge levels, and can be fired earlier at the cost of damage. At charge levels 1 and 2, the attack will do 60% and 80% of its full damage per hit and the explosion radius are reduced to 5 and 7.5 tiles respectively. 
+| Charge Level | Damage  | Mastered  |
+| ------------ | ------- | --------- |
+| Level 1      | 54 (Ki) | 67.2 (Ki) |
+| Level 2      | 72 (Ki) | 89.6 (Ki) |
+| Level 3      | 90 (Ki) | 112 (Ki)  |
 # Unlock Conditions
+The criteria for unlocking Eraser Cannon is:
+- Unlocking Legendary Super Saiyan
+	- Master Super Saiyan C-Type (Z)
+	- Reach Hardmode
+	- Transform with Super Saiyan C-Type (Z) active
 
-# Notes
-![[Pasted image 20261230062957.png]]
+After unlocking Legendary Super Saiyan, Eraser Cannon will be unlocked.

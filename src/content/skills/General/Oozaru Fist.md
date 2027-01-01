@@ -1,6 +1,6 @@
 ---
 title: Oozaru Fist
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: The Power of the Great Ape courses through your fist.
 published: 2026-12-26
 categories:
@@ -39,7 +39,7 @@ infobox:
         - label: Charge Level
           value: 1
           
-        - label: Projectile Speed
+        - label: Speed
           value: 35
           
         - label: Knockback
@@ -61,7 +61,7 @@ infobox:
         - label: Charge Level
           value: 1
            
-        - label: Projectile Speed
+        - label: Speed
           value: 35
           
         - label: Knockback

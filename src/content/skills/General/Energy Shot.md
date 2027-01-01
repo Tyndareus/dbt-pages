@@ -1,6 +1,6 @@
 ---
 title: Energy Shot
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: Charged Piercing Shot
 published: 2026-12-26
 categories: 
@@ -31,15 +31,17 @@ infobox:
         - label: Ki
           values:
             - 70 per second
+            - 35 Charge Level 1
+            - 70 Charge Level 2
             - 105 Fully Charged
         
         - label: Charge Time
           value: 1.5s
         
         - label: Charge Level
-          value: 1
+          value: 3
           
-        - label: Projectile Speed
+        - label: Speed
           value: 28
           
         - label: Knockback
@@ -53,15 +55,17 @@ infobox:
         - label: Ki
           values:
             - 52 per second
+            - 26 Charge Level 1
+            - 52 Charge Level 2
             - 78 Fully Charged
         
         - label: Charge Time
           value: 1.5s
         
         - label: Charge Level
-          value: 1
+          value: 3
            
-        - label: Projectile Speed
+        - label: Speed
           value: 28
           
         - label: Knockback
@@ -69,6 +73,13 @@ infobox:
 ---
 # Overview
 Energy Shot is a Charged Blast Projectile. When holding attack, a ball of energy forms around your hand. When the attack button is released, a ball of energy is shot towards the cursor. Upon hitting an entity, the Energy Shot bursts, dealing 50% of the projectile's damage to enemies behind it. At higher charge levels, the burst becomes larger. The attack has 3 charge levels, and can be fired earlier at the cost of damage. At charge levels 1 and 2, the projectile will do 60% and 80% of its full damage per hit. At full charge, the shot has slight homing capabilities, and will bend towards the enemy that is nearest to the cursor. The projectile is also able to pierce 2 enemies at full charge. Killing an enemy with Energy shot refunds 30% of the Ki spent on charging up the attack.
+
+| Charge Level | Damage  | Mastered |
+| ------------ | ------- | -------- |
+| Level 1      | 36 (Ki) | 45 (Ki)  |
+| Level 2      | 48 (Ki) | 60 (Ki)  |
+| Level 3      | 60 (Ki) | 75 (Ki)  |
+
 # Unlock Conditions
 The criteria for unlocking Energy Shot is:
 - Having 2,300 Permanent Ki

@@ -1,6 +1,6 @@
 ---
 title: Spirit Ball
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: A Tracking Ball of Energy
 published: 2026-12-26
 categories:
@@ -31,7 +31,7 @@ infobox:
         - label: Ki
           value: 220
           
-        - label: Projectile Speed
+        - label: Speed
           value: 35
           
         - label: Knockback
@@ -45,7 +45,7 @@ infobox:
         - label: Ki
           value: 165
            
-        - label: Projectile Speed
+        - label: Speed
           value: 35
           
         - label: Knockback
@@ -59,6 +59,6 @@ The criteria to unlock Spirit Ball is:
 	- Reach Hardmode (Kill Wall of Flesh)
 
 Afterwards, talking to Roshi will unlock Spirit Ball.
-# Notes
+# Notes & Tips
 - Spirit Ball has low Ki Cost and does not drain Ki when the attack is being used, making it great for Ki economy.
 - The projectile also lasts a long time and deals high damage, making it great for the Destroyer.

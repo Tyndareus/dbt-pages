@@ -1,6 +1,6 @@
 ---
 title: Ki Blast
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: The First Ki Attack
 published: 2026-12-26
 categories:
@@ -33,7 +33,7 @@ infobox:
         - label: Ki
           value: 18
           
-        - label: Projectile Speed
+        - label: Speed
           value: 10
           
         - label: Knockback
@@ -48,7 +48,7 @@ infobox:
           value: 14
     
            
-        - label: Projectile Speed
+        - label: Speed
           value: 10
     
           
@@ -59,13 +59,13 @@ infobox:
 Ki Blast is the first universal ki attack that is accessible via Roshi's quest. It fires one inaccurate blast at the cursor. The damage of Ki Blast scales with Max Ki.
 
 Every trait has access to it, and the name of the attack is displayed as "(Trait Name) Ki Blast". Upon mastery, the title "(Mastered)" will be added at the end of the attack name.
-# Unlock 
+# Unlock Conditions
 The criteria for unlocking Ki Blast is:
 - Setting all keybinds in controls.
 - 5 Wood
 
 Afterwards, talk to Roshi, who spawns in the world upon creation.
-# Notes
+# Notes & Tips
 - At 13,500 Permanent Ki, the damage of Ki Blast maxes out at 35 when unmastered. When mastered, the damage of Ki Blast is 43.
 - For Ancient Trait Saiyans, Ki Blast is able to inflict damage on NPCs. This is important for unlocking Evil Saiyan.
 - Every trait inherits the color of their attack from the trait of the user. 

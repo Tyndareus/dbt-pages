@@ -1,6 +1,6 @@
 ---
 title: Desastre Claw
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: Summon Claws that drain life from enemies
 published: 2026-12-26
 categories: 
@@ -20,18 +20,21 @@ infobox:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
-          value: Check (Ki)
+          value: 88 (Ki)
           
         - label: Ki
           values:
             - 308 on Cast
             - 40 per second 
           
-        - label: Projectile Speed
+        - label: Speed
           value: 5
           
         - label: Knockback
           value: 2
+          
+        - label: Immunity Frames
+          value: 5
 
     - title: Stats (Mastered)
       fields:
@@ -43,11 +46,14 @@ infobox:
             - 231 on Cast
             - 40 per second
            
-        - label: Projectile Speed
+        - label: Speed
           value: 5
           
         - label: Knockback
           value: 2
+          
+        - label: Immunity Frames
+          value: 5
 ---
 # Overview
 Desastre Claw is an Ancient trait exclusive skill. When used, it spawns a Claw as a minion, which chases enemies within a specific radius of it. Every time a claw deals damage, the user heals a portion of Health, from 1 to 4 Health. The more forms unlocked, the more claws can be summoned. The damage of each Claw decreases as more minions are summoned. When all forms are unlocked, up to a maximum of 4 Claws can be summoned. Desastre Claw also benefits from the Cumber Set, which increases the limit of Desastre Claw minions by 2. The maximum number of minions that can be spawned is 6.

@@ -1,6 +1,6 @@
 ---
 title: Instant Transmission
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: Teleportation using Ki
 published: 2026-12-26
 categories: 

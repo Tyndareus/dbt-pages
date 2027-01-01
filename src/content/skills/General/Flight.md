@@ -1,6 +1,6 @@
 ---
 title: Flight
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: The ability to harness Ki for Flight
 published: 2026-12-26
 categories: 

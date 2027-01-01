@@ -1,6 +1,6 @@
 ---
 title: Ultra Spirit Bomb
-author: Errick-Schumacher-Kennedy
+author: Errick
 description: Spirit Bomb, with a vortex.
 published: 2026-12-26
 categories:
@@ -39,7 +39,7 @@ infobox:
         - label: Charge Level
           value: 1
           
-        - label: Projectile Speed
+        - label: Speed
           value: 4
           
         - label: Knockback
@@ -61,7 +61,7 @@ infobox:
         - label: Charge Level
           value: 1
            
-        - label: Projectile Speed
+        - label: Speed
           value: 4
           
         - label: Knockback
