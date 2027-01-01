@@ -1,7 +1,7 @@
 ---
 title: Galick Gun
 author: Errick
-description: The First Beam Attack
+description: Placeholder
 published: 2026-12-26
 categories:
   - prodigy
