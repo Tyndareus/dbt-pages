@@ -62,7 +62,7 @@ infobox:
           value: 4
 ---
 # Overview
-Omega Blaster is a Legendary Primal Trait exclusive Ultimate. Upon holding attack, Omega Blaster will charge up, consuming Ki as the button is held. When the projectile is shot, it travels towards the cursor. After 25 tiles, the ball expands, which increases the hitbox. When it hits an enemy, it holds the enemy in place, and the user shoots 6 smaller balls of energy. These 6 balls increase the damage  which then explodes the initial ball in a 15 tile radius, dealing 2 times the base damage of the attack. This puts Omega Blaster on a special cooldown which prevents it from sticking to enemies, and will only explode on impact.
+Omega Blaster is a Legendary Primal Trait exclusive Ultimate. Upon holding attack, Omega Blaster will charge up, consuming Ki as the button is held. When the projectile is shot, it travels towards the cursor. After 25 tiles, the ball expands, which increases the hitbox. When it hits an enemy, it holds the enemy in place, and the user shoots 6 smaller balls of energy. Each blast increase the final blast damage by 20. The initial projectile then explodes in a 15 tile radius. This puts Omega Blaster on a special cooldown which prevents it from sticking to enemies, and will only explode on impact.
 
 # Unlock Conditions
 The criteria for unlocking Omega Blaster is:
