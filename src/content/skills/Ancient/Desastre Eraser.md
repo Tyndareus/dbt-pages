@@ -1,7 +1,7 @@
 ---
 title: Desastre Eraser
 author: Errick
-description: An Ancient Beam Attack 
+description: An Ancient Beam Attack
 published: 2026-12-26
 categories:
   - ancient
@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Beam
-      
+
     - label: Traits
-      values: 
+      values:
         - Ancient
 
   sections:
@@ -21,26 +21,26 @@ infobox:
       fields:
         - label: Damage
           value: 24 (Ki)
-          
+
         - label: Ki
           values:
             - 150 per second
             - 375 Charge Level 1
             - 750 Charge Level 2
             - 1,125 Fully Charged
-        
+
         - label: Charge Time
           value: 7.5s
-        
+
         - label: Charge Level
           value: 3
-          
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 
@@ -48,26 +48,26 @@ infobox:
       fields:
         - label: Damage
           value: 30 (Ki)
-          
+
         - label: Ki
           values:
             - 112 per second
             - 280 Charge Level 1
             - 560 Charge Level 2
             - 840 Fully Charged
-        
+
         - label: Charge Time
           value: 7.5s
-        
+
         - label: Charge Level
           value: 3
-           
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 ---
@@ -80,8 +80,8 @@ Desastre Eraser is an Ancient Exclusive charged beam attack. When held, the user
 | Level 2      | 19.2 (Ki) | 24 (Ki)  |
 | Level 3      | 24 (Ki)   | 30 (Ki)  |
 
-# Unlock Conditions 
-The criteria to unlock Desastre Eraser is:
+# Unlock Conditions
+The criteria for unlocking Desastre Eraser is:
 - Unlocking Super Saiyan (Evil)
 	- Reach Hardmode
 	- Deal 25% to an active boss

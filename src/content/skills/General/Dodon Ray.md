@@ -3,7 +3,7 @@ title: Dodon Ray
 author: Errick
 description: Piercing Beam Shot
 published: 2026-12-26
-categories: 
+categories:
   - general
 infobox:
   icon: DodonRay
@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Beam Projectile
-      
+
     - label: Traits
-      values: 
+      values:
         - Divine
         - Low Class
         - Prodigy
@@ -27,13 +27,13 @@ infobox:
       fields:
         - label: Damage
           value: 18 (Ki)
-          
+
         - label: Ki
           value: 72
-          
+
         - label: Speed
           value: 60
-          
+
         - label: Knockback
           value: 0
 
@@ -41,13 +41,13 @@ infobox:
       fields:
         - label: Damage
           value: 22 (Ki)
-          
+
         - label: Ki
           value: 54
-           
+
         - label: Speed
           value: 60
-          
+
         - label: Knockback
           value: 0
 ---
@@ -55,11 +55,13 @@ infobox:
 Dodon Ray is a beam type projectile that can pierce through enemies. It fires one thin beam directly at the cursor. The projectile can pierce through 14 blocks or 5 enemies before dissipating.
 
 Every trait has access to it. Upon mastery, the title "(Mastered)" will be added at the end of the attack name.
+
 # Unlock Conditions
 The criteria for unlocking Dodon Ray is:
 - Having 650 Permanent Ki.
 
 Afterwards, it will be automatically available in your skill menu.
+
 # Notes & Tips
-- Dodon Ray is unlocked very early into the game, and is great for dealing with large hordes of enemies. 
+- Dodon Ray is unlocked very early into the game, and is great for dealing with large hordes of enemies.
 - The fast use speed and projectile speed also helps with fighting fast enemies, though the Ki drain of the move can be an issue in the early game.

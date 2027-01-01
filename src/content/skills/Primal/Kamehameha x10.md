@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Beam
-      
+
     - label: Traits
-      values: 
+      values:
         - Primal
 
   sections:
@@ -21,26 +21,26 @@ infobox:
       fields:
         - label: Damage
           value: 30 (Ki)
-          
+
         - label: Ki
           values:
             - 169 per second
             - 422 Charge Level 1
             - 845 Charge Level 2
             - 1,267 Fully Charged
-        
+
         - label: Charge Time
           value: 7.5s
-        
+
         - label: Charge Level
           value: 3
-          
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 
@@ -48,26 +48,26 @@ infobox:
       fields:
         - label: Damage
           value: 37 (Ki)
-          
+
         - label: Ki
           values:
             - 126 per second
             - 315 Charge Level 1
             - 630 Charge Level 2
             - 945 Fully Charged
-        
+
         - label: Charge Time
           value: 7.5s
-        
+
         - label: Charge Level
           value: 3
-           
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 ---
@@ -84,5 +84,6 @@ Kamehameha x10 is a Primal Trait exclusive chargeable beam. Upon holding attack,
 The criteria for unlocking Kamehameha x10 is:
 - Unlocking Super Saiyan 4
 	- Defeat Golem
-	- With a Blutz Wave Generator, finish the Solar Eclipse Event with it in the inventory, then use it. 
+	- With a Blutz Wave Generator, finish the Solar Eclipse Event with it in the inventory, then use it.
+
 Upon unlocking Super Saiyan 4, Kamehameha x10 will be immediately unlocked and accessible.

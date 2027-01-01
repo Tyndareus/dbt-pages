@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Beam
-      
+
     - label: Traits
-      values: 
+      values:
         - Legendary
 
   sections:
@@ -21,24 +21,24 @@ infobox:
       fields:
         - label: Damage
           value: 45 (Ki)
-          
+
         - label: Ki
           values:
             - 1,000 per second
             - 1,000 Fully Charged
-        
+
         - label: Charge Time
           value: 1s
-        
+
         - label: Charge Level
           value: 1
-          
+
         - label: Speed
           value: 10
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 10
 
@@ -46,24 +46,24 @@ infobox:
       fields:
         - label: Damage
           value: 56 (Ki)
-          
+
         - label: Ki
           values:
             - 750 per second
             - 750 Fully Charged
-        
+
         - label: Charge Time
           value: 1s
-        
+
         - label: Charge Level
           value: 1
-           
+
         - label: Speed
           value: 10
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 10
 ---
@@ -75,6 +75,6 @@ The criteria for unlocking Gigantic Roar is:
 - Unlocking Full Power Super Saiyan
 	- Master Super Saiyan C-Type
 	- Defeat Lunatic Cultist
-	- Drop to 50% Health in a boss fight with Super Saiyan C-Type active 
+	- Drop to 50% Health in a boss fight with Super Saiyan C-Type active
 
 Upon transforming into Full Power Super Saiyan, Gigantic Roar will be immediately unlocked and accessible.

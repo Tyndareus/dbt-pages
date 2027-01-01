@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Beam
-      
+
     - label: Traits
-      values: 
+      values:
         - Primal
 
   sections:
@@ -21,26 +21,26 @@ infobox:
       fields:
         - label: Damage
           value: 20 (Ki)
-          
+
         - label: Ki
           values:
             - 97 per second
             - 145 Charge Level 1
             - 291 Charge Level 2
             - 436 Fully Charged
-        
+
         - label: Charge Time
           value: 4.5s
-        
+
         - label: Charge Level
           value: 3
-          
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 
@@ -48,26 +48,26 @@ infobox:
       fields:
         - label: Damage
           value: 25 (Ki)
-          
+
         - label: Ki
           values:
             - 72 per second
             - 108 Charge Level 1
             - 216 Charge Level 2
             - 324 Fully Charged
-        
+
         - label: Charge Time
           value: 4.5s
-        
+
         - label: Charge Level
           value: 3
-           
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 ---
@@ -84,4 +84,5 @@ Kamehameha x5 is a Primal Trait exclusive chargeable beam. Upon holding attack, 
 The criteria for unlocking Kamehameha x5 is:
 - Having 4,500 Permanent Ki
 - Mastery of Energy Wave
+
 Upon fulfilling this criteria, Kamehameha x5 will be immediately unlocked and accessible.

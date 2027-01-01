@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Beam
-      
+
     - label: Traits
-      values: 
+      values:
         - Legendary Primal
 
   sections:
@@ -21,26 +21,26 @@ infobox:
       fields:
         - label: Damage
           value: 40 (Ki)
-          
+
         - label: Ki
           values:
             - 300 per second
             - 650 Charge Level 1
             - 1,300 Charge Level 2
             - 1,950 Fully Charged
-        
+
         - label: Charge Time
           value: 6.5s
-        
+
         - label: Charge Level
           value: 3
-          
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 
@@ -48,26 +48,26 @@ infobox:
       fields:
         - label: Damage
           value: 50 (Ki)
-          
+
         - label: Ki
           values:
             - 225 per second
             - 487 Charge Level 1
             - 975 Charge Level 2
             - 1,462 Fully Charged
-        
+
         - label: Charge Time
           value: 6.5s
-        
+
         - label: Charge Level
           value: 3
-           
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 ---

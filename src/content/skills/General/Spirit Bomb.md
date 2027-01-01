@@ -11,6 +11,7 @@ infobox:
   fields:
     - label: Skill Type
       value: Ultimate
+
     - label: Traits
       values:
         - Divine
@@ -20,41 +21,53 @@ infobox:
         - Legendary
         - Legendary Primal
         - Ancient
+
   sections:
     - title: Stats (Unmastered)
       fields:
         - label: Damage
           value: 148 (Ki)
+
         - label: Ki
           values:
             - 320 per second
             - 1,600 Charge Level 1
             - 3,200 Charge Level 2
             - 4,800 Fully Charged
+
         - label: Charge Time
           value: 15s
+
         - label: Charge Level
           value: 3
+
         - label: Speed
           value: 4
+
         - label: Knockback
           value: 1
+
     - title: Stats (Mastered)
       fields:
         - label: Damage
           value: 185 (Ki)
+
         - label: Ki
           values:
             - 240 per second
             - 1,200 Charge Level 1
             - 2,400 Charge Level 2
             - 3,600 Fully Charged
+
         - label: Charge Time
           value: 15s
+
         - label: Charge Level
           value: 3
+
         - label: Speed
           value: 4
+
         - label: Knockback
           value: 1
 ---
@@ -70,10 +83,11 @@ After using level 2 or 3, the debuff "Spirit Energy Spent" will be given to the 
 | Level 3      | 185 (Ki)  | 259 (Ki)                | 231.25 (Ki) | 323.75 (Ki)               |
 
 # Unlock Conditions
-The criteria for unlocking Spirit Bomb is: 
+The criteria for unlocking Spirit Bomb is:
 - Defeating all 3 Mechanical Bosses.
 
 Afterwards, talking to Goku and pressing the "Teach" button will unlock the Spirit Bomb.
+
 # Notes & Tips
 - Even though level 3 requires unlocking the trait's first form, by the time you unlock Spirit Bomb, it is likely that you have obtained the first form.
-- Upon defeating Plantera, the Namekian will give the player the Champion's Belt. This accessory makes Spirit Bomb charge faster, makes it stronger and larger, as well as reducing the timer on the "Spirit Energy Spent" debuff. 
+- Upon defeating Plantera, the Namekian will give the player the Champion's Belt. This accessory makes Spirit Bomb charge faster, makes it stronger and larger, as well as reducing the timer on the "Spirit Energy Spent" debuff.

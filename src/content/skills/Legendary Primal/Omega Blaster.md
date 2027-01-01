@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Ultimate
-      
+
     - label: Traits
-      values: 
+      values:
         - Legendary Primal
 
   sections:
@@ -21,21 +21,21 @@ infobox:
       fields:
         - label: Damage
           value: 160 (Ki)
-          
+
         - label: Ki
           values:
             - 300 per second
             - 1,200 Fully Charged
-        
+
         - label: Charge Time
           value: 4s
-        
+
         - label: Charge Level
           value: 1
-          
+
         - label: Speed
           value: 9
-          
+
         - label: Knockback
           value: 4
 
@@ -43,21 +43,21 @@ infobox:
       fields:
         - label: Damage
           value: 200 (Ki)
-          
+
         - label: Ki
           values:
             - 225 per second
             - 900 Fully Charged
-        
+
         - label: Charge Time
           value: 4s
-        
+
         - label: Charge Level
           value: 1
-           
+
         - label: Speed
           value: 9
-          
+
         - label: Knockback
           value: 4
 ---
@@ -69,6 +69,6 @@ The criteria for unlocking Omega Blaster is:
 - Unlocking Legendary Super Saiyan 4
 	- Master Legendary Super Saiyan 3
 	- Defeat Golem
-	- Then, with a Blutz Wave Generator, finish the Solar Eclipse Event with it in the inventory, then use it. 
+	- Then, with a Blutz Wave Generator, finish the Solar Eclipse Event with it in the inventory, then use it.
 
 Upon transforming into Legendary Super Saiyan 4, Omega Blaster will be immediately unlocked and accessible.

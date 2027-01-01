@@ -12,9 +12,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Blast Projectile
-      
+
     - label: Traits
-      values: 
+      values:
         - Legendary
 
   sections:
@@ -22,23 +22,23 @@ infobox:
       fields:
         - label: Damage
           value: 12 (Ki)
-          
+
         - label: Ki
           values:
             - 300 per second
             - 175 Charge Level 1
             - 350 Charge Level 2
             - 525 Fully Charged
-        
+
         - label: Charge Time
           value: 1.75s
-        
+
         - label: Charge Level
           value: 3
-          
+
         - label: Speed
           value: 25
-          
+
         - label: Knockback
           value: 6
 
@@ -46,23 +46,23 @@ infobox:
       fields:
         - label: Damage
           value: 15 (Ki)
-          
+
         - label: Ki
           values:
             - 225 per second
             - 131 Charge Level 1
             - 262 Charge Level 2
             - 393 Fully Charged
-        
+
         - label: Charge Time
           value: 1.75s
-        
+
         - label: Charge Level
           value: 3
-           
+
         - label: Speed
           value: 25
-          
+
         - label: Knockback
           value: 6
 ---
@@ -76,8 +76,8 @@ Trap Shooter is a chargeable blast projectile available to Legendary and Legenda
 | Level 3      | 12 (Ki) | 15 (Ki)  |
 
 # Unlock Conditions
-The criteria to unlock Trap Shooter is:
+The criteria for unlocking Trap Shooter is:
 - Having 4,000 Permanent Ki
 - Mastering Energy Shot
-  
+
 Afterwards, Trap Shooter will be automatically available in your skill menu.

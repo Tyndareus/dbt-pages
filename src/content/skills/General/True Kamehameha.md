@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Beam
-      
+
     - label: Traits
-      values: 
+      values:
         - Divine
         - Low Class
         - Prodigy
@@ -27,26 +27,26 @@ infobox:
       fields:
         - label: Damage
           value: 50 (Ki)
-          
+
         - label: Ki
           values:
             - 280 per second
             - 746 Charge Level 1
             - 1,493 Charge Level 2
             - 2,240 Fully Charged
-        
+
         - label: Charge Time
           value: 8s
-        
+
         - label: Charge Level
           value: 3
-          
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 6
 
@@ -54,26 +54,26 @@ infobox:
       fields:
         - label: Damage
           value: 62 (Ki)
-          
+
         - label: Ki
           values:
             - 210 per second
             - 560 Charge Level 1
             - 1,120 Charge Level 2
             - 1,680 Fully Charged
-        
+
         - label: Charge Time
           value: 8s
-        
+
         - label: Charge Level
           value: 3
-           
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 6
 ---

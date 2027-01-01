@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Beam
-      
+
     - label: Traits
-      values: 
+      values:
         - Low Class
 
   sections:
@@ -21,26 +21,26 @@ infobox:
       fields:
         - label: Damage
           value: 24 (Ki)
-          
+
         - label: Ki
           values:
             - 78 per second
             - 195 Charge Level 1
             - 390 Charge Level 2
             - 585 Fully Charged
-        
+
         - label: Charge Time
           value: 7.5s
-        
+
         - label: Charge Level
           value: 3
-          
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 
@@ -48,26 +48,26 @@ infobox:
       fields:
         - label: Damage
           value: 30 (Ki)
-          
+
         - label: Ki
           values:
             - 58 per second
             - 145 Charge Level 1
             - 290 Charge Level 2
             - 435 Fully Charged
-        
+
         - label: Charge Time
           value: 7.5s
-        
+
         - label: Charge Level
           value: 3
-           
+
         - label: Speed
           value: 5
-          
+
         - label: Knockback
           value: 2
-          
+
         - label: Immunity Frames
           value: 8
 ---

@@ -3,7 +3,7 @@ title: Energy Blade
 author: Errick
 description: A Melee Ki Attack
 published: 2026-12-26
-categories: 
+categories:
   - general
 infobox:
   icon: EnergyBlade
@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Blast
-      
+
     - label: Traits
-      values: 
+      values:
         - Divine
         - Low Class
         - Prodigy
@@ -27,16 +27,13 @@ infobox:
       fields:
         - label: Damage
           value: 50 (Ki)
-          
+
         - label: Ki
-          value: 84 per cast
-        
-        - label: Charge Time
-          value: 1s
-          
+          value: 84
+
         - label: Speed
           value: 1
-          
+
         - label: Knockback
           value: 5
 
@@ -44,25 +41,25 @@ infobox:
       fields:
         - label: Damage
           value: 74 (Ki)
-          
+
         - label: Ki
-          value: 63 per cast
-           
+          value: 63
+
         - label: Speed
           value: 1
-          
+
         - label: Knockback
           value: 5
 ---
-
-
 # Overview
 Energy Blade is a close-range Ki attack that slices in a short distance towards your cursor. One use of the attack slices the blade upwards, then downwards in quick succession, dealing damage twice. The attack also shows the trait name of the user, similarly to Ki Blast.
+
 # Unlock Conditions
 The criteria for unlocking Energy Blade is:
 - Having 15,000 Permanent Ki
 
 Afterwards, Energy Blade will be automatically available in your skill menu.
+
 # Notes & Tips
 - Since the only requirement for this attack is having 15,000 Permanent Ki, the attack is technically obtainable even before Hardmode.
 - This move is able to hit all mobs within its range, so it is great for dealing with hordes.

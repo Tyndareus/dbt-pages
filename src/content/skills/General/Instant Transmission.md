@@ -3,19 +3,17 @@ title: Instant Transmission
 author: Errick
 description: Teleportation using Ki
 published: 2026-12-26
-categories: 
+categories:
   - general
-
 infobox:
   icon: InstantTransmission
   caption: Instant Transmission Sprite
-  
   fields:
     - label: Skill Type
       value: Utility
-      
+
     - label: Traits
-      values: 
+      values:
         - Divine
         - Low Class
         - Prodigy
@@ -25,13 +23,15 @@ infobox:
         - Ancient
 ---
 # Overview
-Instant Transmission is the last utility skill taught by Goku. It allows the user to teleport to any ally, NPC or Ki Beacon, at the cost of Ki. 
+Instant Transmission is the last utility skill taught by Goku. It allows the user to teleport to any ally, NPC or Ki Beacon, at the cost of Ki.
+
 # Unlock Conditions
 The criteria for unlocking Instant Transmission is:
 - Reaching Hardmode
 - Kill all Mechanical Bosses
 
 Afterwards, talk to Goku to learn Instant Transmission.
+
 # Mastery
 At level 1, Instant Transmission works similarly to a Wormhole Potion. By left clicking an NPC, a teammate, or a Ki Beacon, 1,000 Ki will be consumed and the player will be teleported to their destination.
 

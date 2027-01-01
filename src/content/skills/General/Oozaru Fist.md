@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Ultimate
-      
+
     - label: Traits
-      values: 
+      values:
         - Divine
         - Low Class
         - Prodigy
@@ -27,21 +27,21 @@ infobox:
       fields:
         - label: Damage
           value: 100 (Ki)
-          
+
         - label: Ki
           values:
             - 94 per second
             - 94 Fully Charged
-        
+
         - label: Charge Time
           value: 1s
-        
+
         - label: Charge Level
           value: 1
-          
+
         - label: Speed
           value: 35
-          
+
         - label: Knockback
           value: 3
 
@@ -49,21 +49,21 @@ infobox:
       fields:
         - label: Damage
           value: 125 (Ki)
-          
+
         - label: Ki
           values:
             - 70 per second
             - 70 Fully Charged
-        
+
         - label: Charge Time
           value: 1s
-        
+
         - label: Charge Level
           value: 1
-           
+
         - label: Speed
           value: 35
-          
+
         - label: Knockback
           value: 3
 ---
@@ -74,6 +74,6 @@ Oozaru Fist is a Melee Ultimate skill. When the attack button is held, the spiri
 The criteria for unlocking Oozaru Fist is:
 - Completing Roshi's 6th quest
 	- Kill Great Ape
- 
+
 # Notes & Tips
 - The Oozaru Fist is able to pierce infinitely and deal more damage infinitely, making it good for groups of enemies.

@@ -3,7 +3,7 @@ title: Destructo Disc
 author: Errick
 description: Infinite Piercing Disc
 published: 2026-12-26
-categories: 
+categories:
   - general
 infobox:
   icon: DestructoDisc
@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Blast Projectile
-      
+
     - label: Traits
-      values: 
+      values:
         - Divine
         - Low Class
         - Prodigy
@@ -27,24 +27,24 @@ infobox:
       fields:
         - label: Damage
           value: 48 (Ki)
-          
+
         - label: Ki
           values:
             - 120 per second
             - 240 Fully Charged
-        
+
         - label: Charge Time
           value: 2s
-        
-        - label: Charge Levels
+
+        - label: Charge Level
           value: 1
-        
+
         - label: Speed
           value: 20
-          
+
         - label: Knockback
           value: 3
-          
+
         - label: Immunity Frames
           value: 5
 
@@ -52,24 +52,24 @@ infobox:
       fields:
         - label: Damage
           value: 60 (Ki)
-          
+
         - label: Ki
           values:
             - 90 per second
             - 180 Fully Charged
-        
+
         - label: Charge Time
           value: 2s
-        
+
         - label: Charge Level
           value: 1
-           
+
         - label: Speed
           value: 20
-          
+
         - label: Knockback
           value: 3
-          
+
         - label: Immunity Frames
           value: 5
 ---
@@ -81,6 +81,7 @@ The criteria for unlocking Destructo Disc is:
 - Beating the world's Evil Boss, Eater of Worlds or Brain of Cthulu.
 
 Afterwards, talk to Roshi to claim Destructo Disc.
+
 # Notes & Tips
 - As the projectile is able to infinitely pierce enemies, it is great for large hordes of enemies, and segmented bosses like Eater of Worlds.
 - The projectile is also able to hit the same enemy more than once, this is good for dealing with bosses with large hitboxes like Great Ape.

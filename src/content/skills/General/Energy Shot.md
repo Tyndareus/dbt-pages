@@ -3,7 +3,7 @@ title: Energy Shot
 author: Errick
 description: Charged Piercing Shot
 published: 2026-12-26
-categories: 
+categories:
   - general
 infobox:
   icon: ProdigyEnergyShot
@@ -11,9 +11,9 @@ infobox:
   fields:
     - label: Skill Type
       value: Charged Blast Projectile
-      
+
     - label: Traits
-      values: 
+      values:
         - Divine
         - Low Class
         - Prodigy
@@ -27,23 +27,23 @@ infobox:
       fields:
         - label: Damage
           value: 60 (Ki)
-          
+
         - label: Ki
           values:
             - 70 per second
             - 35 Charge Level 1
             - 70 Charge Level 2
             - 105 Fully Charged
-        
+
         - label: Charge Time
           value: 1.5s
-        
+
         - label: Charge Level
           value: 3
-          
+
         - label: Speed
           value: 28
-          
+
         - label: Knockback
           value: 3
 
@@ -51,23 +51,23 @@ infobox:
       fields:
         - label: Damage
           value: 75 (Ki)
-          
+
         - label: Ki
           values:
             - 52 per second
             - 26 Charge Level 1
             - 52 Charge Level 2
             - 78 Fully Charged
-        
+
         - label: Charge Time
           value: 1.5s
-        
+
         - label: Charge Level
           value: 3
-           
+
         - label: Speed
           value: 28
-          
+
         - label: Knockback
           value: 3
 ---
@@ -86,6 +86,6 @@ The criteria for unlocking Energy Shot is:
 - Mastering Ki Blast
 
 Afterwards, Energy Shot will be available in the skills menu immediately.
+
 # Notes & Tips
-- The attack inherits the name and color from the user's trait, similar to 
 - Since it can pierce enemies and has a burst on impact, it can be used on small hordes of enemies.
