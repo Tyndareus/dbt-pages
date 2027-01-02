@@ -71,6 +71,10 @@ infobox:
         - label: Immunity Frames
           value: 8
 ---
+
+> [!Warning]
+> You are looking at the page Gigantic Omega, the skill for the Legendary Primal Trait. For the Legendary Trait Users, see [Gigantic Omega Storm](/dbt-pages/skills/Legendary/Gigantic%20Omega%20Storm/).
+
 # Overview
 Gigantic Omega is a Legendary Primal Trait exclusive chargeable beam. Upon holding attack, Gigantic Omega will charge up, consuming Ki as the button is held. The attack has 3 charge levels, and can be fired earlier at the cost of damage. At charge levels 1 and 2, the beam will do 60% and 80% of its full damage per hit.
 
