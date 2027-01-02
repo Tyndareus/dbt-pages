@@ -1,7 +1,7 @@
 ---
 title: Low Class
 author: Errick
-description: Summon Claws that drain life from enemies
+description: Might as well be human.
 published: 2027-01-02
 infobox:
   icon: LowClassTrait
