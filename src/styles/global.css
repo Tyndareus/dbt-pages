@@ -851,3 +851,14 @@ a {
     align-items: flex-start;
   }
 }
+
+.skill-icon {
+  display: inline-block;
+  width: 64px;
+  height: 64px;
+  border: 2px solid #4b5563;
+  border-radius: 6px;
+  background-color: #111827;
+  background-image: url("/dbt-pages/images/atlas/IconAtlas.png");
+  background-repeat: no-repeat;
+}
