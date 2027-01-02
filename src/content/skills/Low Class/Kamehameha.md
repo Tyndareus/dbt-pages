@@ -83,6 +83,6 @@ Kamehameha is a Low Class Trait exclusive chargeable beam. Upon holding attack, 
 # Unlock Conditions
 The criteria for unlocking Kamehameha is:
 - Having 4,000 Permanent Ki
-- Mastery of Energy Wave
+- Mastery of [Energy Wave](/dbt-pages/skills/General/Energy%20Wave/)
 
 Upon fulfilling this criteria, Kamehameha will be immediately unlocked and accessible.
