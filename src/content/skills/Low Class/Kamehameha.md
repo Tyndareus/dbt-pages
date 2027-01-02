@@ -80,6 +80,8 @@ Kamehameha is a Low Class Trait exclusive chargeable beam. Upon holding attack, 
 | Level 2      | 16 (Ki) | 20 (Ki)  |
 | Level 3      | 20 (Ki) | 25 (Ki)  |
 
+![Zenith demo](/dbt-pages/images/skills/zenith-demo.gif)
+
 # Unlock Conditions
 The criteria for unlocking Kamehameha is:
 - Having 4,000 Permanent Ki
